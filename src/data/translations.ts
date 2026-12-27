@@ -1,0 +1,1362 @@
+export type Language = "en" | "hi" | "mr";
+
+export type ProjectTranslation = {
+  category: string;
+  projectType: string;
+  shortDescription: string;
+  description: string;
+  note?: string;
+  features: { title: string; detail: string }[];
+  screenshots: Record<string, { label: string; title: string; caption: string }>;
+};
+
+export type TranslationDict = {
+  skipToContent: string;
+  swipeHint: string;
+  nav: {
+    about: string;
+    services: string;
+    work: string;
+    experience: string;
+    skills: string;
+    contact: string;
+    letsTalk: string;
+    languageLabel: string;
+    toggleThemeDark: string;
+    toggleThemeLight: string;
+  };
+  hero: {
+    greeting: string;
+    iam: string;
+    roles: string[];
+    status: string;
+    positioning: string;
+    intro: string;
+    exploreWork: string;
+    getInTouch: string;
+    marqueeItems: string[];
+  };
+  about: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    studioBadge: string;
+    leadPrefix: string;
+    leadMiddle: string;
+    p1: string;
+    p2: string;
+    p3: string;
+    roleLabel: string;
+    roleValue: string;
+    designedForLabel: string;
+    designedForValue: string;
+    backgroundLabel: string;
+    backgroundValue: string;
+    highlights: { title: string; detail: string }[];
+  };
+  services: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    subtitle: string;
+    idealForLabel: string;
+    items: { title: string; description: string; idealFor: string }[];
+  };
+  work: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    subtitleSingle: string;
+    subtitleMulti: string;
+    featuredBadge: string;
+    viewLive: string;
+    viewCaseStudy: string;
+    overviewLabel: string;
+    categoryLabel: string;
+    projectTypeLabel: string;
+    technologyLabel: string;
+    openLiveDemo: string;
+    requestSimilar: string;
+    featuresLabel: string;
+    expandLabel: string;
+    prevLabel: string;
+    nextLabel: string;
+    backToWork: string;
+    detail: {
+      techStackLabel: string;
+      keyFeaturesLabel: string;
+      ctaEyebrow: string;
+      ctaTitlePrefix: string;
+      ctaTitleSuffix: string;
+      ctaText: string;
+      sendEmailBtn: string;
+      contactOptionsBtn: string;
+      moreWorkLabel: string;
+      viewLabel: string;
+    };
+  };
+  projects: Record<string, ProjectTranslation>;
+  experience: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    subtitle: string;
+    items: {
+      role: string;
+      organization: string;
+      period: string;
+      location?: string;
+      description: string;
+    }[];
+  };
+  skills: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    subtitle: string;
+    centerTitle: string;
+    centerSubtitle: string;
+    selectedTool: string;
+    clickNodeHint: string;
+    itemLabels: Record<string, string>;
+    categories: { category: string; description: string }[];
+  };
+  process: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    stepPrefix: string;
+    steps: { title: string; description: string }[];
+  };
+  faq: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    subtitle: string;
+    items: { question: string; answer: string }[];
+  };
+  contact: {
+    eyebrow: string;
+    titleStart: string;
+    titleAccent: string;
+    subtitle: string;
+    availableBadge: string;
+    panelHeading: string;
+    panelText: string;
+    whatsappBtn: string;
+    instagramBtn: string;
+    formEyebrow: string;
+    formHeading: string;
+    nameLabel: string;
+    namePlaceholder: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    messageLabel: string;
+    messagePlaceholder: string;
+    submitBtn: string;
+    formHelper: string;
+    emailWord: string;
+    rowNotes: {
+      whatsapp: string;
+      email: string;
+      instagram: string;
+      linkedin: string;
+    };
+  };
+  footer: {
+    badge: string;
+    ctaStart: string;
+    ctaAccent: string;
+    description: string;
+    navHeading: string;
+    connectHeading: string;
+    tagline: string;
+    positioning: string;
+    backToTop: string;
+  };
+  notFound: {
+    badge: string;
+    titleStart: string;
+    titleAccent: string;
+    description: string;
+    backHomeBtn: string;
+    viewCaseStudyBtn: string;
+    jumpLabel: string;
+  };
+};
+
+export const translations: Record<Language, TranslationDict> = {
+  en: {
+    skipToContent: "Skip to content",
+    swipeHint: "Swipe →",
+    nav: {
+      about: "About",
+      services: "Services",
+      work: "Work",
+      experience: "Experience",
+      skills: "Skills",
+      contact: "Contact",
+      letsTalk: "Let's Talk",
+      languageLabel: "Language",
+      toggleThemeDark: "Switch to dark mode",
+      toggleThemeLight: "Switch to light mode",
+    },
+    hero: {
+      greeting: "Welcome to my corner of the web",
+      iam: "I'm",
+      roles: ["Web Designer", "Frontend Developer", "AI-Assisted Builder"],
+      status: "Open to Client Projects",
+      positioning: "Website Design & Frontend Development",
+      intro:
+        "I design and build modern, responsive websites for businesses, brands, and special occasions — bringing ideas to life through thoughtful design and frontend development.",
+      exploreWork: "Explore My Work",
+      getInTouch: "Get in Touch",
+      marqueeItems: [
+        "WEBSITE DESIGN",
+        "RESPONSIVE LAYOUTS",
+        "NEXT.JS",
+        "WEDDING & EVENT WEBSITES",
+        "LANDING PAGES",
+        "AI-ASSISTED WORKFLOW",
+        "PERSONAL PORTFOLIOS",
+        "FRONTEND DEVELOPMENT",
+      ],
+    },
+    about: {
+      eyebrow: "About Me",
+      titleStart: "Who I Am &",
+      titleAccent: "How I Work",
+      studioBadge: "Muskan Web Studio · By Muskan Gond",
+      leadPrefix: "Hi, I'm Muskan — the creator behind",
+      leadMiddle: "",
+      p1: "I'm passionate about website design and frontend development. I enjoy turning ideas into clean, modern, and responsive digital experiences.",
+      p2: "I work on websites for businesses, brands, and special occasions, with a focus on thoughtful layouts, user-friendly experiences, and attention to detail.",
+      p3: "My approach combines creativity, continuous learning, and modern web technologies to bring ideas to life.",
+      roleLabel: "Role",
+      roleValue: "Web Designer & Developer",
+      designedForLabel: "Designed For",
+      designedForValue: "Businesses, Brands & Events",
+      backgroundLabel: "Background",
+      backgroundValue:
+        "Pursuing Graduation · Web Design & AI-Assisted Development Internship at Avhad Enterprises",
+      highlights: [
+        {
+          title: "Clarity First",
+          detail:
+            "Calm, uncluttered layouts where every section serves a clear purpose.",
+        },
+        {
+          title: "Every Screen",
+          detail:
+            "Careful balance and typography across mobile, tablet, and desktop.",
+        },
+        {
+          title: "Built Honestly",
+          detail:
+            "Thoughtful frontend craft grounded in continuous learning.",
+        },
+      ],
+    },
+    services: {
+      eyebrow: "What I Offer",
+      titleStart: "Websites I Can",
+      titleAccent: "Build for You",
+      subtitle:
+        "Focused, honest website design and frontend development services for businesses, brands, and special moments.",
+      idealForLabel: "Ideal for",
+      items: [
+        {
+          title: "Business Websites",
+          description:
+            "Modern websites for small businesses, entrepreneurs, furniture brands, and service providers to build their online presence.",
+          idealFor: "Small & local businesses",
+        },
+        {
+          title: "Wedding & Event Websites",
+          description:
+            "Beautiful digital invitations and event websites that bring important moments and wedding details together.",
+          idealFor: "Couples & event planners",
+        },
+        {
+          title: "Landing Pages & Portfolio Websites",
+          description:
+            "Clean, engaging landing pages and personal portfolio websites designed to present brands, services, and ideas.",
+          idealFor: "Entrepreneurs & personal brands",
+        },
+      ],
+    },
+    work: {
+      eyebrow: "Featured Work",
+      titleStart: "Live Website",
+      titleAccent: "Showcase",
+      subtitleSingle:
+        "My completed featured website — real screenshots, thoughtful layout, and a live preview link.",
+      subtitleMulti:
+        "A curated collection of websites designed and developed for businesses, brands, and special moments.",
+      featuredBadge: "Featured Project",
+      viewLive: "View Live Website",
+      viewCaseStudy: "View Case Study",
+      overviewLabel: "Project Overview",
+      categoryLabel: "Category",
+      projectTypeLabel: "Project Type",
+      technologyLabel: "Technology",
+      openLiveDemo: "Open Live Demo",
+      requestSimilar: "Request a Similar Website",
+      featuresLabel: "Features Implemented",
+      expandLabel: "Expand",
+      prevLabel: "Previous",
+      nextLabel: "Next",
+      backToWork: "Back to Selected Work",
+      detail: {
+        techStackLabel: "Technology Stack",
+        keyFeaturesLabel: "Key Features",
+        ctaEyebrow: "Start a Project",
+        ctaTitlePrefix: "Interested in a website like",
+        ctaTitleSuffix: "?",
+        ctaText:
+          "Tell me about your business, brand, or upcoming occasion and let's bring your idea to life.",
+        sendEmailBtn: "Send an Email",
+        contactOptionsBtn: "Contact Options",
+        moreWorkLabel: "More Work",
+        viewLabel: "View",
+      },
+    },
+    projects: {
+      "forever-together": {
+        category: "Wedding & Event Website",
+        projectType: "Personal Portfolio Project",
+        shortDescription:
+          "A romantic digital wedding invitation website bringing the couple's story, events, gallery memories, venue directions, and RSVP together in one responsive experience.",
+        description:
+          "Forever Together is a romantic digital wedding invitation website designed to bring wedding details together in one elegant experience. It presents the couple's story, wedding events, gallery, venue information, and RSVP experience through a thoughtful and responsive design.",
+        note: "This is my featured completed project. Rather than adding invented projects, it is presented in full detail using real screenshots from the live website.",
+        features: [
+          {
+            title: "Wedding Invitation Homepage",
+            detail:
+              "Grand palace double-doors opening hero framed by crimson roses, brass lanterns, and a chandelier to set the tone immediately.",
+          },
+          {
+            title: "Couple Introduction & Scroll Journey",
+            detail:
+              "Illustrated horizontal wedding journey introducing Clara & Julian across Haldi, Mehendi, Sangeet, Wedding, and Reception with an Add to Calendar link.",
+          },
+          {
+            title: "Wedding Events & Schedule",
+            detail:
+              "Three illustrated scroll cards detailing Ceremony, Cocktail Hour, and Dinner & Dancing with timings and venue context.",
+          },
+          {
+            title: "Gallery & Countdown Reveal",
+            detail:
+              "Rose-framed live countdown clock paired with a Pre-Wedding Memories frame reveal and replay control.",
+          },
+          {
+            title: "Venue Information & Dress Code",
+            detail:
+              "Direct Google Maps links for every event location plus a Garden Formal attire and color palette guide.",
+          },
+          {
+            title: "Interactive RSVP Section",
+            detail:
+              "Clean guest response form featuring attendance toggle buttons, guest count selector, dietary notes, and a message box for wishes.",
+          },
+        ],
+        screenshots: {
+          journey: {
+            label: "Journey",
+            title: "Illustrated Wedding Journey",
+            caption:
+              "Scroll-driven horizontal scene introducing the couple and guiding guests across every celebration milestone.",
+          },
+          hero: {
+            label: "Hero",
+            title: "Palace Entrance Hero",
+            caption:
+              "Ornate ivory-and-gold double doors framed with crimson roses welcoming guests into the invitation.",
+          },
+          events: {
+            label: "Events",
+            title: "Wedding Day Schedule",
+            caption:
+              "Three illustrated scroll cards organizing ceremony, cocktail hour, and reception times with Google Maps links.",
+          },
+          gallery: {
+            label: "Gallery",
+            title: "Countdown & Pre-Wedding Memories",
+            caption:
+              "Rose-framed live countdown paired with the Pre-Wedding Memories frame reveal via the View Frames control.",
+          },
+          rsvp: {
+            label: "RSVP",
+            title: "Reserve Your Seat Form",
+            caption:
+              "Warm silk-and-pearl RSVP layout with attendance toggle buttons, guest selector, dietary notes, and couple wishes.",
+          },
+        },
+      },
+    },
+    experience: {
+      eyebrow: "My Journey",
+      titleStart: "Background &",
+      titleAccent: "Experience",
+      subtitle:
+        "A transparent look at my academic foundation, internship learning, and freelance launch.",
+      items: [
+        {
+          role: "Independent Web Designer & Developer",
+          organization: "Muskan Web Studio",
+          period: "Present",
+          location: "Remote · India",
+          description:
+            "Designing and launching clean, responsive websites for small businesses, brands, and special occasions using modern web tools and AI-assisted workflows.",
+        },
+        {
+          role: "Website Design & AI-Assisted Development Intern",
+          organization: "Avhad Enterprises",
+          period: "Internship",
+          description:
+            "Contributed to website design, responsive UI layouts, and AI-assisted frontend project development including work with Next.js.",
+        },
+        {
+          role: "Graduation",
+          organization: "Undergraduate Studies",
+          period: "Pursuing",
+          location: "India",
+          description:
+            "Currently pursuing graduation while building hands-on web design and frontend projects alongside academics.",
+        },
+      ],
+    },
+    skills: {
+      eyebrow: "Skills & Tools",
+      titleStart: "Tools I Use to",
+      titleAccent: "Build Websites",
+      subtitle:
+        "Verified web fundamentals, frameworks, and workflow tools — presented honestly without fake percentages.",
+      centerTitle: "Muskan",
+      centerSubtitle: "Web Studio",
+      selectedTool: "Selected tool",
+      clickNodeHint: "Click any node above to highlight",
+      itemLabels: {},
+      categories: [
+        {
+          category: "Frontend Development",
+          description:
+            "Core web fundamentals practiced across static and interactive frontend projects.",
+        },
+        {
+          category: "Frameworks & Technologies",
+          description:
+            "Modern stack used to build fast, structured, and responsive websites.",
+        },
+        {
+          category: "Development Tools",
+          description:
+            "Version control and everyday workflow tools. AI-assisted development is used to support exploration and speed — never as a substitute for fundamentals.",
+        },
+        {
+          category: "Design & Responsive Skills",
+          description:
+            "Focused on calm editorial hierarchy, readable typography, and consistent screen adaptation.",
+        },
+      ],
+    },
+    process: {
+      eyebrow: "How We Work",
+      titleStart: "Three Simple",
+      titleAccent: "Steps",
+      stepPrefix: "STEP",
+      steps: [
+        {
+          title: "Understand",
+          description:
+            "Understand the client's goals, requirements, audience, and website needs.",
+        },
+        {
+          title: "Design & Develop",
+          description:
+            "Create a thoughtful website design and build a responsive frontend experience.",
+        },
+        {
+          title: "Review & Deliver",
+          description:
+            "Review the website, test its functionality, make agreed improvements, and deliver the final work.",
+        },
+      ],
+    },
+    faq: {
+      eyebrow: "Common Questions",
+      titleStart: "Frequently Asked",
+      titleAccent: "Questions",
+      subtitle:
+        "Clear, straightforward answers so you know exactly how we work together before reaching out.",
+      items: [
+        {
+          question: "How long does it take to build a website?",
+          answer:
+            "Most one-page business websites, landing pages, or digital wedding invitations are completed within 5 to 10 days once all text, photos, and references are shared. Larger websites take a little longer depending on sections.",
+        },
+        {
+          question: "What details do I need to share to get started?",
+          answer:
+            "Just send your brand or event name, a short note about what you want to showcase, any photos or logo you have, and contact details (or event schedule & venue for wedding invitations). We can plan the layout together.",
+        },
+        {
+          question: "Will my website look good on mobile phones?",
+          answer:
+            "Yes — every website is designed and tested for mobile phones, tablets, and desktop screens so visitors get a clean, smooth experience no matter what device they use.",
+        },
+        {
+          question: "Can I request changes or edits after seeing the design?",
+          answer:
+            "Of course. We review the draft website together before final delivery, and you can request adjustments to text, images, colors, or spacing so the final result feels right for you.",
+        },
+        {
+          question:
+            "Do you also build backend features like login, database, or payments?",
+          answer:
+            "I specialize in website design and frontend development. If your project also needs backend features such as login systems, databases, or payment gateways, I can collaborate with a backend developer for a smooth handoff.",
+        },
+      ],
+    },
+    contact: {
+      eyebrow: "Get In Touch",
+      titleStart: "Start Your",
+      titleAccent: "Website Project",
+      subtitle:
+        "Have a website idea or project in mind? Reach out on WhatsApp, Instagram DM, or email and let's bring it to life.",
+      availableBadge: "Available for new projects",
+      panelHeading: "Ready to bring your idea online?",
+      panelText:
+        "Reach out directly on WhatsApp, Instagram DM, or email. No spam, no obligation — just a friendly conversation about your website.",
+      whatsappBtn: "WhatsApp Chat",
+      instagramBtn: "Instagram DM",
+      formEyebrow: "Send a Message",
+      formHeading: "Tell me about your project",
+      nameLabel: "Your Name",
+      namePlaceholder: "e.g. Priya Sharma",
+      emailLabel: "Email Address",
+      emailPlaceholder: "you@example.com",
+      messageLabel: "Project Details",
+      messagePlaceholder:
+        "What kind of website do you need? (business, wedding invitation, landing page, portfolio...)",
+      submitBtn: "Send Enquiry",
+      formHelper: "Opens your email app addressed to",
+      emailWord: "Email",
+      rowNotes: {
+        whatsapp: "Fastest reply for website enquiries and project chats.",
+        email: "Best for detailed briefs and project discussions.",
+        instagram: "DM for quick questions and studio updates.",
+        linkedin: "Connect professionally and follow my journey.",
+      },
+    },
+    footer: {
+      badge: "Open for Freelance Projects",
+      ctaStart: "Let's craft something",
+      ctaAccent: "memorable.",
+      description:
+        "Websites for Businesses, Brands & Special Moments. Designing modern, responsive websites with calm structure and thoughtful frontend craft.",
+      navHeading: "Navigation",
+      connectHeading: "Connect",
+      tagline: "Designed with care. Built with purpose.",
+      positioning: "Website Design & Frontend Development",
+      backToTop: "Back to top",
+    },
+    notFound: {
+      badge: "Error 404 · Page Not Found",
+      titleStart: "Looks like this page took a",
+      titleAccent: "detour.",
+      description:
+        "The link you followed may be mistyped or no longer exists. Let's take you back to the portfolio.",
+      backHomeBtn: "Back to Home",
+      viewCaseStudyBtn: "View Live Case Study",
+      jumpLabel: "Or jump straight to",
+    },
+  },
+
+  hi: {
+    skipToContent: "मुख्य हिस्से पर जाएं",
+    swipeHint: "आगे स्लाइड करें →",
+    nav: {
+      about: "मेरे बारे में",
+      services: "सेवाएं",
+      work: "मेरा काम",
+      experience: "अनुभव",
+      skills: "स्किल्स",
+      contact: "संपर्क",
+      letsTalk: "बात करें",
+      languageLabel: "भाषा",
+      toggleThemeDark: "डार्क मोड चालू करें",
+      toggleThemeLight: "लाइट मोड चालू करें",
+    },
+    hero: {
+      greeting: "मेरी वेबसाइट पर आपका स्वागत है",
+      iam: "मैं हूँ",
+      roles: ["वेब डिज़ाइनर", "फ्रंटएंड डेवलपर", "एआई-असिस्टेड बिल्डर"],
+      status: "नए प्रोजेक्ट्स के लिए उपलब्ध",
+      positioning: "वेबसाइट डिज़ाइन और फ्रंटएंड डेवलपमेंट",
+      intro:
+        "मैं छोटे बिज़नेस, ब्रांड्स और खास मौकों (जैसे शादी) के लिए साफ, मॉडर्न और मोबाइल-फ्रेंडली वेबसाइट बनाती हूँ — ताकि आपका आइडिया ऑनलाइन अच्छे से दिखे।",
+      exploreWork: "मेरा काम देखें",
+      getInTouch: "संपर्क करें",
+      marqueeItems: [
+        "वेबसाइट डिज़ाइन",
+        "मोबाइल-फ्रेंडली लेआउट्स",
+        "नेक्स्ट.जेएस",
+        "वेडिंग और इवेंट वेबसाइट्स",
+        "लैंडिंग पेजेस",
+        "एआई-असिस्टेड वर्कफ्लो",
+        "पर्सनल पोर्टफोलियो",
+        "फ्रंटएंड डेवलपमेंट",
+      ],
+    },
+    about: {
+      eyebrow: "मेरे बारे में",
+      titleStart: "मैं कौन हूँ और",
+      titleAccent: "कैसे काम करती हूँ",
+      studioBadge: "Muskan Web Studio · मुस्कान गोंड द्वारा",
+      leadPrefix: "नमस्ते, मैं मुस्कान हूँ —",
+      leadMiddle: "की क्रिएटर।",
+      p1: "मुझे वेबसाइट डिज़ाइन और फ्रंटएंड डेवलपमेंट बहुत पसंद है। मैं आपके आइडिया को साफ, सुंदर और हर स्क्रीन पर सही दिखने वाली वेबसाइट में बदलती हूँ।",
+      p2: "मैं बिज़नेस, पर्सनल ब्रांड और शादी जैसे खास मौकों के लिए वेबसाइट बनाती हूँ — जहाँ आसान लेआउट और छोटी-छोटी बारीकियों पर पूरा ध्यान होता है।",
+      p3: "मेरा तरीका सिंपल है: क्रिएटिविटी, लगातार सीखना और आज की मॉडर्न वेब टेक्नोलॉजी का सही इस्तेमाल।",
+      roleLabel: "भूमिका",
+      roleValue: "वेब डिज़ाइनर और डेवलपर",
+      designedForLabel: "किसके लिए",
+      designedForValue: "बिज़नेस, ब्रांड्स और इवेंट्स",
+      backgroundLabel: "पृष्ठभूमि",
+      backgroundValue:
+        "ग्रेजुएशन जारी · Avhad Enterprises में वेबसाइट डिज़ाइन और एआई-असिस्टेड डेवलपमेंट इंटर्नशिप",
+      highlights: [
+        {
+          title: "साफ और सिंपल डिज़ाइन",
+          detail: "बिना भीड़भाड़ के ऐसा लेआउट जो हर विज़िटर को तुरंत समझ आए।",
+        },
+        {
+          title: "हर स्क्रीन पर परफेक्ट",
+          detail: "मोबाइल, टैबलेट और लैपटॉप — तीनों पर बैलेंस और साफ रीडिंग।",
+        },
+        {
+          title: "ईमानदार काम",
+          detail: "लगातार सीखते हुए साफ और भरोसेमंद वेबसाइट बनाने पर फोकस।",
+        },
+      ],
+    },
+    services: {
+      eyebrow: "मेरी सेवाएं",
+      titleStart: "मैं आपके लिए कौन-सी",
+      titleAccent: "वेबसाइट बना सकती हूँ",
+      subtitle:
+        "बिज़नेस, ब्रांड्स और खास मौकों के लिए साफ और भरोसेमंद वेबसाइट डिज़ाइन सेवाएं।",
+      idealForLabel: "किसके लिए सही",
+      items: [
+        {
+          title: "बिज़नेस वेबसाइट्स",
+          description:
+            "छोटे बिज़नेस, दुकान, फर्नीचर ब्रांड और सर्विस देने वालों के लिए मॉडर्न वेबसाइट — ताकि लोग आप पर आसानी से भरोसा करें।",
+          idealFor: "छोटे और लोकल बिज़नेस",
+        },
+        {
+          title: "वेडिंग और इवेंट वेबसाइट्स",
+          description:
+            "शादी और खास कार्यक्रमों के लिए सुंदर डिजिटल इनविटेशन वेबसाइट — जहाँ तारीख, वेन्यू, फोटो और RSVP सब एक लिंक में मिलें।",
+          idealFor: "कपल्स और इवेंट प्लानर्स",
+        },
+        {
+          title: "लैंडिंग पेज और पोर्टफोलियो",
+          description:
+            "अपनी सर्विस, लॉन्च या पर्सनल ब्रांड को साफ और असरदार तरीके से दिखाने के लिए वन-पेज वेबसाइट और पोर्टफोलियो।",
+          idealFor: "क्रिएटर्स और पर्सनल ब्रांड्स",
+        },
+      ],
+    },
+    work: {
+      eyebrow: "मेरा प्रोजेक्ट",
+      titleStart: "लाइव वेबसाइट",
+      titleAccent: "शोकेस",
+      subtitleSingle:
+        "मेरा पूरा किया हुआ मुख्य प्रोजेक्ट — असली स्क्रीनशॉट्स, साफ लेआउट और लाइव वेबसाइट लिंक के साथ।",
+      subtitleMulti:
+        "बिज़नेस, ब्रांड्स और खास मौकों के लिए बनाई गई वेबसाइट्स का कलेक्शन।",
+      featuredBadge: "मुख्य प्रोजेक्ट",
+      viewLive: "लाइव वेबसाइट देखें",
+      viewCaseStudy: "पूरी जानकारी देखें",
+      overviewLabel: "प्रोजेक्ट के बारे में",
+      categoryLabel: "कैटेगरी",
+      projectTypeLabel: "प्रोजेक्ट टाइप",
+      technologyLabel: "टेक्नोलॉजी",
+      openLiveDemo: "लाइव डेमो खोलें",
+      requestSimilar: "ऐसी वेबसाइट बनवाएं",
+      featuresLabel: "खास फीचर्स",
+      expandLabel: "बड़ा देखें",
+      prevLabel: "पिछला",
+      nextLabel: "अगला",
+      backToWork: "सभी काम पर वापस जाएं",
+      detail: {
+        techStackLabel: "टेक्नोलॉजी स्टैक",
+        keyFeaturesLabel: "खास फीचर्स",
+        ctaEyebrow: "नया प्रोजेक्ट शुरू करें",
+        ctaTitlePrefix: "क्या आपको",
+        ctaTitleSuffix: "जैसी वेबसाइट चाहिए?",
+        ctaText:
+          "अपने बिज़नेस, ब्रांड या आने वाले कार्यक्रम के बारे में बताएं — आइए इसे ऑनलाइन सुंदर तरीके से बनाते हैं।",
+        sendEmailBtn: "ईमेल भेजें",
+        contactOptionsBtn: "संपर्क के तरीके",
+        moreWorkLabel: "और काम",
+        viewLabel: "देखें",
+      },
+    },
+    projects: {
+      "forever-together": {
+        category: "वेडिंग और इवेंट वेबसाइट",
+        projectType: "पर्सनल पोर्टफोलियो प्रोजेक्ट",
+        shortDescription:
+          "एक सुंदर डिजिटल शादी का इनविटेशन वेबसाइट — जिसमें कपल की कहानी, कार्यक्रम, फोटो गैलरी, वेन्यू का रास्ता और RSVP सब एक जगह मिलता है।",
+        description:
+          "Forever Together एक रोमांटिक डिजिटल शादी की इनविटेशन वेबसाइट है। इसमें कपल की कहानी, शादी के सभी कार्यक्रम, गैलरी, वेन्यू की जानकारी और RSVP फॉर्म को साफ और मोबाइल-फ्रेंडली डिज़ाइन में एक साथ दिखाया गया है।",
+        note: "यह मेरा पूरा किया हुआ मुख्य प्रोजेक्ट है। कोई नकली प्रोजेक्ट जोड़ने की जगह, इसे लाइव वेबसाइट के असली स्क्रीनशॉट्स के साथ पूरी डिटेल में दिखाया गया है।",
+        features: [
+          {
+            title: "वेडिंग इनविटेशन होमपेज",
+            detail:
+              "लाल गुलाब, झूमर और सुनहरे दरवाज़ों वाला भव्य ओपनिंग हीरो सेक्शन — जो खोलते ही शाही एहसास देता है।",
+          },
+          {
+            title: "कपल परिचय और स्क्रॉल जर्नी",
+            detail:
+              "हल्दी, मेहंदी, संगीत, शादी और रिसेप्शन — हर रस्म को स्क्रॉल-बेस्ड स्टोरी और Add to Calendar लिंक के साथ दिखाया गया है।",
+          },
+          {
+            title: "शादी के कार्यक्रम और शेड्यूल",
+            detail:
+              "सेरेमनी, कॉकटेल आवर और डिनर के समय व जगह की जानकारी तीन सुंदर कार्ड्स में दी गई है।",
+          },
+          {
+            title: "गैलरी और काउंटडाउन",
+            detail:
+              "गुलाब के फ्रेम में लाइव काउंटडाउन घड़ी और प्री-वेडिंग फोटो यादें दिखाने का सुंदर फीचर।",
+          },
+          {
+            title: "वेन्यू की जानकारी और ड्रेस कोड",
+            detail:
+              "हर इवेंट के लिए सीधे Google Maps लोकेशन लिंक और मेहमानों के लिए कलर पैलेट व ड्रेस कोड गाइड।",
+          },
+          {
+            title: "इंटरैक्टिव RSVP फॉर्म",
+            detail:
+              "आने-न आने का बटन, मेहमानों की संख्या चुनने का ऑप्शन, खाने से जुड़ी जानकारी और शुभकामना संदेश लिखने की सुविधा।",
+          },
+        ],
+        screenshots: {
+          journey: {
+            label: "सफर",
+            title: "इंटरैक्टिव वेडिंग जर्नी",
+            caption:
+              "स्क्रॉल करने पर खुलने वाला सीन, जो मेहमानों को कपल की कहानी और हर कार्यक्रम तक ले जाता है।",
+          },
+          hero: {
+            label: "होम",
+            title: "पैलेस एंट्रेंस हीरो",
+            caption:
+              "लाल गुलाब और सुनहरी डिज़ाइन वाले दरवाज़े, जो मेहमानों का शानदार स्वागत करते हैं।",
+          },
+          events: {
+            label: "कार्यक्रम",
+            title: "शादी का पूरा शेड्यूल",
+            caption:
+              "तीन कार्ड्स में सेरेमनी, कॉकटेल और रिसेप्शन का समय और Google Maps लोकेशन लिंक।",
+          },
+          gallery: {
+            label: "गैलरी",
+            title: "काउंटडाउन और फोटो यादें",
+            caption:
+              "लाइव काउंटडाउन घड़ी के साथ प्री-वेडिंग यादें देखने के लिए खास गैलरी सेक्शन।",
+          },
+          rsvp: {
+            label: "RSVP",
+            title: "सीट रिज़र्व करें फॉर्म",
+            caption:
+              "आने की पुष्टि, मेहमानों की संख्या, खाने की पसंद और शुभकामनाओं के लिए साफ RSVP फॉर्म।",
+          },
+        },
+      },
+    },
+    experience: {
+      eyebrow: "मेरा सफर",
+      titleStart: "पढ़ाई और",
+      titleAccent: "अनुभव",
+      subtitle:
+        "मेरी पढ़ाई, इंटर्नशिप और फ्रीलांस शुरुआत की साफ और सच्ची जानकारी।",
+      items: [
+        {
+          role: "स्वतंत्र वेब डिज़ाइनर और डेवलपर",
+          organization: "Muskan Web Studio",
+          period: "अभी जारी",
+          location: "रिमोट · भारत",
+          description:
+            "छोटे बिज़नेस, ब्रांड्स और खास मौकों के लिए मॉडर्न टूल्स और AI-असिस्टेड वर्कफ्लो की मदद से साफ और रिस्पॉन्सिव वेबसाइट बना रही हूँ।",
+        },
+        {
+          role: "वेबसाइट डिज़ाइन और AI-असिस्टेड डेवलपमेंट इंटर्न",
+          organization: "Avhad Enterprises",
+          period: "इंटर्नशिप",
+          description:
+            "वेबसाइट डिज़ाइन, मोबाइल-फ्रेंडली लेआउट और Next.js के साथ AI-असिस्टेड फ्रंटएंड प्रोजेक्ट्स पर काम किया।",
+        },
+        {
+          role: "ग्रेजुएशन (पढ़ाई)",
+          organization: "अंडरग्रेजुएट पढ़ाई",
+          period: "जारी है",
+          location: "भारत",
+          description:
+            "पढ़ाई के साथ-साथ प्रैक्टिकल वेबसाइट डिज़ाइन और फ्रंटएंड प्रोजेक्ट्स बनाकर अपनी स्किल बढ़ा रही हूँ।",
+        },
+      ],
+    },
+    skills: {
+      eyebrow: "स्किल्स और टूल्स",
+      titleStart: "वेबसाइट बनाने के लिए",
+      titleAccent: "मेरे टूल्स",
+      subtitle:
+        "असली प्रोजेक्ट्स में इस्तेमाल किए गए टूल्स और स्किल्स — बिना किसी फेक परसेंटेज के।",
+      centerTitle: "मुस्कान",
+      centerSubtitle: "वेब स्टूडियो",
+      selectedTool: "चुना गया टूल",
+      clickNodeHint: "हाइलाइट करने के लिए किसी भी टूल पर क्लिक करें",
+      itemLabels: {
+        HTML: "एचटीएमएल",
+        CSS: "सीएसएस",
+        JavaScript: "जावास्क्रिप्ट",
+        "Next.js": "नेक्स्ट.जेएस",
+        TypeScript: "टाइपस्क्रिप्ट",
+        "Tailwind CSS": "टेलविंड सीएसएस",
+        Git: "गिट",
+        GitHub: "गिटहब",
+        "VS Code": "वीएस कोड",
+        "Responsive Web Design": "रिस्पॉन्सिव डिज़ाइन",
+        "Layout & Typography": "लेआउट और टाइपोग्राफी",
+        "UI Implementation": "यूआई इम्प्लीमेंटेशन",
+        "AI-assisted workflow": "एआई-असिस्टेड वर्कफ्लो",
+      },
+      categories: [
+        {
+          category: "फ्रंटएंड डेवलपमेंट",
+          description: "स्टैटिक और इंटरैक्टिव वेबसाइट्स में प्रैक्टिस की गई बेसिक नींव।",
+        },
+        {
+          category: "फ्रेमवर्क और टेक्नोलॉजी",
+          description: "तेज़ और साफ रिस्पॉन्सिव वेबसाइट बनाने के लिए मॉडर्न टेक स्टैक।",
+        },
+        {
+          category: "डेवलपमेंट टूल्स",
+          description:
+            "रोज़मर्रा के काम और कोड मैनेजमेंट के टूल्स। एआई का उपयोग काम तेज़ और बेहतर करने के लिए किया जाता है — बेसिक स्किल्स के विकल्प के रूप में नहीं।",
+        },
+        {
+          category: "डिज़ाइन और रिस्पॉन्सिव स्किल्स",
+          description: "सुंदर टाइपोग्राफी, साफ लेआउट और हर स्क्रीन साइज़ पर सही फिटिंग।",
+        },
+      ],
+    },
+    process: {
+      eyebrow: "काम करने का तरीका",
+      titleStart: "बस तीन आसान",
+      titleAccent: "स्टेप्स",
+      stepPrefix: "स्टेप",
+      steps: [
+        {
+          title: "समझना",
+          description: "आपकी ज़रूरत, बिज़नेस गोल और वेबसाइट में क्या चाहिए — इसे आराम से समझना।",
+        },
+        {
+          title: "डिज़ाइन और डेवलप",
+          description: "एक साफ डिज़ाइन तैयार करना और मोबाइल-फ्रेंडली वेबसाइट बनाना।",
+        },
+        {
+          title: "रिव्यू और डिलीवरी",
+          description: "वेबसाइट को साथ में चेक करना, ज़रूरी बदलाव करना और फाइनल लिंक सौंपना।",
+        },
+      ],
+    },
+    faq: {
+      eyebrow: "आम सवाल",
+      titleStart: "अक्सर पूछे जाने वाले",
+      titleAccent: "सवाल",
+      subtitle: "संपर्क करने से पहले ज़रूरी बातों के सीधे और आसान जवाब।",
+      items: [
+        {
+          question: "वेबसाइट बनने में कितना समय लगता है?",
+          answer:
+            "ज़्यादातर वन-पेज बिज़नेस वेबसाइट, लैंडिंग पेज या डिजिटल शादी का कार्ड 5 से 10 दिन में तैयार हो जाता है (सारी जानकारी और फोटो मिलने के बाद)। बड़ी वेबसाइट में थोड़ा ज़्यादा समय लग सकता है।",
+        },
+        {
+          question: "शुरुआत करने के लिए मुझे क्या भेजना होगा?",
+          answer:
+            "बस अपने ब्रांड या इवेंट का नाम, थोड़ी जानकारी जो वेबसाइट पर दिखानी है, अपने फोटो या लोगो और कॉन्टैक्ट डिटेल्स भेज दें। बाकी लेआउट हम साथ में तय करेंगे।",
+        },
+        {
+          question: "क्या मेरी वेबसाइट मोबाइल पर भी सही दिखेगी?",
+          answer:
+            "हाँ बिल्कुल! हर वेबसाइट मोबाइल, टैबलेट और लैपटॉप तीनों के लिए टेस्ट करके बनाई जाती है ताकि हर यूज़र को साफ अनुभव मिले।",
+        },
+        {
+          question: "क्या डिज़ाइन देखने के बाद बदलाव करा सकते हैं?",
+          answer:
+            "बिल्कुल। फाइनल डिलीवरी से पहले हम ड्राफ्ट वेबसाइट साथ में देखते हैं और आप टेक्स्ट, फोटो, कलर या स्पेसिंग में ज़रूरी बदलाव बता सकते हैं।",
+        },
+        {
+          question:
+            "क्या आप लॉगिन, डेटाबेस या पेमेंट जैसे बैकएंड फीचर्स भी बनाती हैं?",
+          answer:
+            "मैं मुख्य रूप से वेबसाइट डिज़ाइन और फ्रंटएंड डेवलपमेंट करती हूँ। अगर आपके प्रोजेक्ट में लॉगिन, डेटाबेस या पेमेंट जैसे बैकएंड फीचर्स की ज़रूरत हो, तो मैं एक बैकएंड डेवलपर के साथ मिलकर उसे पूरा करवा सकती हूँ।",
+        },
+      ],
+    },
+    contact: {
+      eyebrow: "संपर्क करें",
+      titleStart: "अपनी वेबसाइट का",
+      titleAccent: "प्रोजेक्ट शुरू करें",
+      subtitle:
+        "कोई वेबसाइट आइडिया या काम है? WhatsApp, Instagram DM या ईमेल पर मैसेज करें — आइए बात करते हैं।",
+      availableBadge: "नए प्रोजेक्ट्स के लिए उपलब्ध",
+      panelHeading: "अपना आइडिया ऑनलाइन लाने के लिए तैयार?",
+      panelText:
+        "सीधे WhatsApp, Instagram DM या ईमेल पर बात करें। कोई झंझट नहीं — बस आपकी वेबसाइट पर एक सीधी और फ्रेंडली बातचीत।",
+      whatsappBtn: "WhatsApp चैट",
+      instagramBtn: "Instagram DM",
+      formEyebrow: "मैसेज भेजें",
+      formHeading: "अपने प्रोजेक्ट के बारे में बताएं",
+      nameLabel: "आपका नाम",
+      namePlaceholder: "जैसे: प्रिया शर्मा",
+      emailLabel: "ईमेल पता",
+      emailPlaceholder: "you@example.com",
+      messageLabel: "प्रोजेक्ट की जानकारी",
+      messagePlaceholder:
+        "आपको किस तरह की वेबसाइट चाहिए? (बिज़नेस, शादी का कार्ड, लैंडिंग पेज, पोर्टफोलियो...)",
+      submitBtn: "मैसेज भेजें",
+      formHelper: "आपका ईमेल ऐप खुलेगा — पता:",
+      emailWord: "ईमेल",
+      rowNotes: {
+        whatsapp: "सबसे तेज़ जवाब के लिए WhatsApp करें।",
+        email: "पूरी जानकारी भेजने के लिए सबसे अच्छा।",
+        instagram: "छोटे सवाल और अपडेट्स के लिए DM करें।",
+        linkedin: "प्रोफेशनल रूप से जुड़ें।",
+      },
+    },
+    footer: {
+      badge: "फ्रीलांस प्रोजेक्ट्स के लिए उपलब्ध",
+      ctaStart: "आइए कुछ खास",
+      ctaAccent: "बनाते हैं।",
+      description:
+        "बिज़नेस, ब्रांड्स और खास मौकों के लिए मॉडर्न और रिस्पॉन्सिव वेबसाइट्स — साफ स्ट्रक्चर और अच्छे डिज़ाइन के साथ।",
+      navHeading: "नेविगेशन",
+      connectHeading: "जुड़ें",
+      tagline: "ध्यान से डिज़ाइन किया गया। मकसद से बनाया गया।",
+      positioning: "वेबसाइट डिज़ाइन और फ्रंटएंड डेवलपमेंट",
+      backToTop: "ऊपर जाएं",
+    },
+    notFound: {
+      badge: "त्रुटि 404 · पेज नहीं मिला",
+      titleStart: "लगता है यह पेज",
+      titleAccent: "नहीं मिला।",
+      description:
+        "जो लिंक आपने खोला है वह गलत हो सकता है या हट चुका है। चलिए वापस पोर्टफोलियो पर चलते हैं।",
+      backHomeBtn: "होम पर जाएं",
+      viewCaseStudyBtn: "लाइव केस स्टडी देखें",
+      jumpLabel: "या सीधे यहां जाएं",
+    },
+  },
+
+  mr: {
+    skipToContent: "मुख्य भागाकडे जा",
+    swipeHint: "पुढे स्वाइप करा →",
+    nav: {
+      about: "माझ्याबद्दल",
+      services: "सेवा",
+      work: "माझे काम",
+      experience: "अनुभव",
+      skills: "कौशल्ये",
+      contact: "संपर्क",
+      letsTalk: "बोला",
+      languageLabel: "भाषा",
+      toggleThemeDark: "डार्क मोड सुरू करा",
+      toggleThemeLight: "लाइट मोड सुरू करा",
+    },
+    hero: {
+      greeting: "माझ्या वेबसाइटवर तुमचे स्वागत आहे",
+      iam: "मी आहे",
+      roles: ["वेब डिझायनर", "फ्रंटएंड डेव्हलपर", "एआय-असिस्टेड बिल्डर"],
+      status: "नवीन प्रोजेक्ट्ससाठी उपलब्ध",
+      positioning: "वेबसाइट डिझाइन आणि फ्रंटएंड डेव्हलपमेंट",
+      intro:
+        "मी छोटे व्यवसाय, ब्रँड्स आणि खास प्रसंगांसाठी (जसे लग्न) स्वच्छ, आधुनिक आणि मोबाइल-फ्रेंडली वेबसाइट बनवते — जेणेकरून तुमची ओळख ऑनलाइन सुंदर दिसेल.",
+      exploreWork: "माझे काम पहा",
+      getInTouch: "संपर्क करा",
+      marqueeItems: [
+        "वेबसाइट डिझाइन",
+        "मोबाइल-फ्रेंडली लेआउट्स",
+        "नेक्स्ट.जेएस",
+        "लग्न आणि इव्हेंट वेबसाइट्स",
+        "लँडिंग पेजेस",
+        "एआय-असिस्टेड वर्कफ्लो",
+        "पर्सनल पोर्टफोलियो",
+        "फ्रंटएंड डेव्हलपमेंट",
+      ],
+    },
+    about: {
+      eyebrow: "माझ्याबद्दल",
+      titleStart: "मी कोण आहे आणि",
+      titleAccent: "कसे काम करते",
+      studioBadge: "Muskan Web Studio · मुस्कान गोंड निर्मित",
+      leadPrefix: "नमस्कार, मी मुस्कान —",
+      leadMiddle: "ची क्रिएटर.",
+      p1: "मला वेबसाइट डिझाइन आणि फ्रंटएंड डेव्हलपमेंटची खूप आवड आहे. मी तुमची कल्पना स्वच्छ, आधुनिक आणि प्रत्येक स्क्रीनवर छान दिसणाऱ्या वेबसाइटमध्ये बदलते.",
+      p2: "मी व्यवसाय, पर्सनल ब्रँड आणि लग्न/कार्यक्रमांसाठी वेबसाइट बनवते — जिथे सोपी मांडणी आणि प्रत्येक बारकाव्यावर लक्ष दिले जाते.",
+      p3: "माझी पद्धत सोपी आहे: सर्जनशीलता, सतत शिकत राहणे आणि आधुनिक वेब तंत्रज्ञानाचा योग्य वापर.",
+      roleLabel: "भूमिका",
+      roleValue: "वेब डिझायनर आणि डेव्हलपर",
+      designedForLabel: "कोणासाठी",
+      designedForValue: "व्यवसाय, ब्रँड्स आणि इव्हेंट्स",
+      backgroundLabel: "पार्श्वभूमी",
+      backgroundValue:
+        "पदवी शिक्षण सुरू · Avhad Enterprises मध्ये वेबसाइट डिझाइन आणि एआय-असिस्टेड डेव्हलपमेंट इंटर्नशिप",
+      highlights: [
+        {
+          title: "स्वच्छ आणि सोपे डिझाइन",
+          detail: "कोणत्याही गोंधळाशिवाय प्रत्येक विभाग लगेच समजणारी मांडणी.",
+        },
+        {
+          title: "प्रत्येक स्क्रीनवर छान",
+          detail: "मोबाइल, टॅबलेट आणि लॅपटॉप — तिन्हीवर सुंदर आणि वाचनीय.",
+        },
+        {
+          title: "प्रामाणिक काम",
+          detail: "सतत शिकत स्वच्छ आणि विश्वासार्ह वेबसाइट बनवण्यावर भर.",
+        },
+      ],
+    },
+    services: {
+      eyebrow: "माझ्या सेवा",
+      titleStart: "मी तुमच्यासाठी कोणत्या",
+      titleAccent: "वेबसाइट बनवू शकते",
+      subtitle:
+        "व्यवसाय, ब्रँड्स आणि खास क्षणांसाठी स्वच्छ व विश्वासार्ह वेबसाइट डिझाइन सेवा.",
+      idealForLabel: "कोणासाठी योग्य",
+      items: [
+        {
+          title: "व्यवसाय वेबसाइट्स",
+          description:
+            "छोटे व्यवसाय, दुकान, फर्निचर ब्रँड्स आणि सेवा देणाऱ्यांसाठी आधुनिक वेबसाइट — ज्यामुळे ग्राहकांचा विश्वास वाढतो.",
+          idealFor: "छोटे आणि स्थानिक व्यवसाय",
+        },
+        {
+          title: "लग्न आणि इव्हेंट वेबसाइट्स",
+          description:
+            "लग्न आणि खास समारंभांसाठी सुंदर डिजिटल पत्रिका वेबसाइट — जिथे तारीख, ठिकाण, फोटो आणि RSVP एकाच लिंकमध्ये मिळतात.",
+          idealFor: "कपल्स आणि इव्हेंट प्लॅनर्स",
+        },
+        {
+          title: "लँडिंग पेज आणि पोर्टफोलियो",
+          description:
+            "तुमची सेवा, लॉन्च किंवा पर्सनल ब्रँड स्पष्टपणे दाखवण्यासाठी आकर्षक लँडिंग पेज आणि पोर्टफोलियो वेबसाइट.",
+          idealFor: "क्रिएटर्स आणि पर्सनल ब्रँड्स",
+        },
+      ],
+    },
+    work: {
+      eyebrow: "माझा प्रोजेक्ट",
+      titleStart: "लाइव्ह वेबसाइट",
+      titleAccent: "शोकेस",
+      subtitleSingle:
+        "माझा पूर्ण झालेला मुख्य प्रोजेक्ट — खऱ्या स्क्रीनशॉट्स, सुंदर मांडणी आणि लाइव्ह लिंकसह.",
+      subtitleMulti:
+        "व्यवसाय, ब्रँड्स आणि खास प्रसंगांसाठी बनवलेल्या वेबसाइट्सचा संग्रह.",
+      featuredBadge: "मुख्य प्रोजेक्ट",
+      viewLive: "लाइव्ह वेबसाइट पहा",
+      viewCaseStudy: "सविस्तर माहिती पहा",
+      overviewLabel: "प्रोजेक्टबद्दल",
+      categoryLabel: "कॅटेगरी",
+      projectTypeLabel: "प्रोजेक्ट प्रकार",
+      technologyLabel: "तंत्रज्ञान",
+      openLiveDemo: "लाइव्ह डेमो उघडा",
+      requestSimilar: "अशी वेबसाइट बनवा",
+      featuresLabel: "मुख्य वैशिष्ट्ये",
+      expandLabel: "मोठे पहा",
+      prevLabel: "मागील",
+      nextLabel: "पुढील",
+      backToWork: "सर्व कामांकडे परत जा",
+      detail: {
+        techStackLabel: "टेक्नोलॉजी स्टॅक",
+        keyFeaturesLabel: "मुख्य वैशिष्ट्ये",
+        ctaEyebrow: "नवीन प्रोजेक्ट सुरू करा",
+        ctaTitlePrefix: "तुम्हाला",
+        ctaTitleSuffix: "सारखी वेबसाइट हवी आहे का?",
+        ctaText:
+          "तुमच्या व्यवसाय, ब्रँड किंवा कार्यक्रमाबद्दल सांगा — आपण तुमची कल्पना ऑनलाइन सुंदरपणे साकारूया.",
+        sendEmailBtn: "ईमेल पाठवा",
+        contactOptionsBtn: "संपर्क पर्याय",
+        moreWorkLabel: "इतर काम",
+        viewLabel: "पहा",
+      },
+    },
+    projects: {
+      "forever-together": {
+        category: "लग्न आणि इव्हेंट वेबसाइट",
+        projectType: "पर्सनल पोर्टफोलियो प्रोजेक्ट",
+        shortDescription:
+          "एक सुंदर डिजिटल लग्नपत्रिका वेबसाइट — ज्यामध्ये जोडप्याची गोष्ट, कार्यक्रम, फोटो गॅलरी, स्थळाची माहिती आणि RSVP सर्व एकाच ठिकाणी मिळते.",
+        description:
+          "Forever Together ही एक आकर्षक डिजिटल लग्नपत्रिका वेबसाइट आहे. यात जोडप्याची गोष्ट, सर्व कार्यक्रम, गॅलरी, स्थळाचा नकाशा आणि RSVP फॉर्म स्वच्छ व मोबाइल-फ्रेंडली मांडणीत एकत्र दिला आहे.",
+        note: "हा माझा पूर्ण झालेला मुख्य प्रोजेक्ट आहे. खोटे प्रोजेक्ट्स जोडण्याऐवजी, हा लाइव्ह वेबसाइटच्या खऱ्या स्क्रीनशॉट्ससह सविस्तर दाखवला आहे.",
+        features: [
+          {
+            title: "लग्नपत्रिका होमपेज",
+            detail:
+              "लाल गुलाब, झुंबर आणि सोन्यासारख्या दरवाजांसह आकर्षक ओपनिंग हीरो सेक्शन — जो पाहताच खास अनुभव देतो.",
+          },
+          {
+            title: "जोडप्याची ओळख आणि स्क्रॉल जर्नी",
+            detail:
+              "हळद, मेहंदी, संगीत, लग्न आणि रिसेप्शन — प्रत्येक सोहळा सुंदर स्क्रॉल स्टोरी आणि Add to Calendar लिंकसह.",
+          },
+          {
+            title: "लग्नाचे कार्यक्रम आणि वेळापत्रक",
+            detail:
+              "तीन आकर्षक कार्ड्समध्ये सेरेमनी, कॉकटेल आणि डिनरची वेळ व ठिकाणाची माहिती दिली आहे.",
+          },
+          {
+            title: "गॅलरी आणि काउंटडाउन",
+            detail:
+              "गुलाबाच्या फ्रेममध्ये लाइव्ह काउंटडाउन घड्याळ आणि प्री-वेडिंग आठवणी दाखवणारा खास विभाग.",
+          },
+          {
+            title: "स्थळाची माहिती आणि ड्रेस कोड",
+            detail:
+              "प्रत्येक कार्यक्रमासाठी थेट Google Maps लिंक आणि पाहुण्यांसाठी कलर पॅलेट व ड्रेस कोड मार्गदर्शन.",
+          },
+          {
+            title: "इंटरअ‍ॅक्टिव्ह RSVP फॉर्म",
+            detail:
+              "येण्याची नोंद, पाहुण्यांची संख्या, जेवणाची माहिती आणि शुभेच्छा संदेश लिहिण्यासाठी सोपा फॉर्म.",
+          },
+        ],
+        screenshots: {
+          journey: {
+            label: "प्रवास",
+            title: "आकर्षक वेडिंग जर्नी",
+            caption:
+              "स्क्रॉल करताना उलगडणारी गोष्ट, जी पाहुण्यांना प्रत्येक कार्यक्रमापर्यंत घेऊन जाते.",
+          },
+          hero: {
+            label: "होम",
+            title: "पॅलेस एन्ट्रन्स हीरो",
+            caption:
+              "लाल गुलाब आणि सोन्यासारख्या डिझाइनचे दरवाजे जे पाहुण्यांचे देखणे स्वागत करतात.",
+          },
+          events: {
+            label: "कार्यक्रम",
+            title: "लग्नाचे वेळापत्रक",
+            caption:
+              "तीन कार्ड्समध्ये सेरेमनी, कॉकटेल आणि रिसेप्शनची वेळ व Google Maps लोकेशन लिंक.",
+          },
+          gallery: {
+            label: "गॅलरी",
+            title: "काउंटडाउन आणि आठवणी",
+            caption:
+              "लाइव्ह काउंटडाउन घड्याळासोबत प्री-वेडिंग फोटो आठवणी पाहण्यासाठी खास गॅलरी.",
+          },
+          rsvp: {
+            label: "RSVP",
+            title: "सीट राखीव करा फॉर्म",
+            caption:
+              "उपस्थिती नोंद, पाहुण्यांची संख्या, जेवणाची पसंद आणि शुभेच्छांसाठी सोपा RSVP फॉर्म.",
+          },
+        },
+      },
+    },
+    experience: {
+      eyebrow: "माझा प्रवास",
+      titleStart: "शिक्षण आणि",
+      titleAccent: "अनुभव",
+      subtitle: "माझे शिक्षण, इंटर्नशिप आणि फ्रीलान्स सुरुवातीची प्रामाणिक माहिती.",
+      items: [
+        {
+          role: "स्वतंत्र वेब डिझायनर आणि डेव्हलपर",
+          organization: "Muskan Web Studio",
+          period: "सुरू आहे",
+          location: "रिमोट · भारत",
+          description:
+            "छोटे व्यवसाय, ब्रँड्स आणि खास प्रसंगांसाठी आधुनिक टूल्स आणि AI-असिस्टेड वर्कफ्लो वापरून स्वच्छ वेबसाइट बनवत आहे.",
+        },
+        {
+          role: "वेबसाइट डिझाइन आणि AI-असिस्टेड डेव्हलपमेंट इंटर्न",
+          organization: "Avhad Enterprises",
+          period: "इंटर्नशिप",
+          description:
+            "वेबसाइट डिझाइन, रिस्पॉन्सिव्ह लेआउट्स आणि Next.js सह AI-असिस्टेड फ्रंटएंड प्रोजेक्ट्सवर काम केले.",
+        },
+        {
+          role: "पदवीचे शिक्षण (Graduation)",
+          organization: "अंडरग्रेजुएट शिक्षण",
+          period: "सुरू आहे",
+          location: "भारत",
+          description:
+            "सध्या पदवीचे शिक्षण घेत असतानाच वेबसाइट डिझाइन आणि फ्रंटएंड प्रोजेक्ट्सवर सराव करत आहे.",
+        },
+      ],
+    },
+    skills: {
+      eyebrow: "कौशल्ये आणि टूल्स",
+      titleStart: "वेबसाइट बनवण्यासाठी",
+      titleAccent: "माझी टूल्स",
+      subtitle:
+        "खऱ्या प्रोजेक्ट्समध्ये वापरलेली टूल्स आणि कौशल्ये — कोणत्याही खोट्या टक्केवारीशिवाय.",
+      centerTitle: "मुस्कान",
+      centerSubtitle: "वेब स्टुडिओ",
+      selectedTool: "निवडलेले टूल",
+      clickNodeHint: "हायलाइट करण्यासाठी कोणत्याही टूलवर क्लिक करा",
+      itemLabels: {
+        HTML: "एचटीएमएल",
+        CSS: "सीएसएस",
+        JavaScript: "जावास्क्रिप्ट",
+        "Next.js": "नेक्स्ट.जेएस",
+        TypeScript: "टाइपस्क्रिप्ट",
+        "Tailwind CSS": "टेलविंड सीएसएस",
+        Git: "गिट",
+        GitHub: "गिटहब",
+        "VS Code": "व्हीएस कोड",
+        "Responsive Web Design": "रिस्पॉन्सिव्ह डिझाइन",
+        "Layout & Typography": "लेआउट आणि टाइपोग्राफी",
+        "UI Implementation": "यूआय इम्प्लीमेंटेशन",
+        "AI-assisted workflow": "एआय-असिस्टेड वर्कफ्लो",
+      },
+      categories: [
+        {
+          category: "फ्रंटएंड डेव्हलपमेंट",
+          description: "स्टॅटिक आणि इंटरअ‍ॅक्टिव्ह वेबसाइट्समध्ये सराव केलेली मूळ कौशल्ये.",
+        },
+        {
+          category: "फ्रेमवर्क आणि तंत्रज्ञान",
+          description: "वेगवान आणि सुबक रिस्पॉन्सिव्ह वेबसाइटसाठी आधुनिक टेक स्टॅक.",
+        },
+        {
+          category: "डेव्हलपमेंट टूल्स",
+          description:
+            "कोड मॅनेजमेंट आणि दैनंदिन कामाची टूल्स. एआयचा वापर काम अधिक वेगवान आणि चांगले करण्यासाठी केला जातो — मूळ कौशल्यांच्या बदल्यात नाही.",
+        },
+        {
+          category: "डिझाइन आणि रिस्पॉन्सिव्ह कौशल्ये",
+          description: "सुंदर अक्षररचना, स्पष्ट मांडणी आणि प्रत्येक स्क्रीनसाठी योग्य रचना.",
+        },
+      ],
+    },
+    process: {
+      eyebrow: "कामाची पद्धत",
+      titleStart: "फक्त तीन सोप्या",
+      titleAccent: "पायऱ्या",
+      stepPrefix: "पायरी",
+      steps: [
+        {
+          title: "समजून घेणे",
+          description: "तुमची गरज, व्यवसायाचे उद्दिष्ट आणि वेबसाइटमध्ये काय हवे ते शांतपणे समजून घेणे.",
+        },
+        {
+          title: "डिझाइन आणि डेव्हलप",
+          description: "स्वच्छ डिझाइन तयार करून मोबाइल-फ्रेंडली वेबसाइट बनवणे.",
+        },
+        {
+          title: "तपासणी आणि सुपूर्द",
+          description: "वेबसाइट एकत्र तपासणे, आवश्यक बदल करणे आणि अंतिम लिंक देणे.",
+        },
+      ],
+    },
+    faq: {
+      eyebrow: "सामान्य प्रश्न",
+      titleStart: "वारंवार विचारले जाणारे",
+      titleAccent: "प्रश्न",
+      subtitle: "संपर्क करण्यापूर्वी महत्त्वाच्या गोष्टींची सरळ आणि सोपी उत्तरे.",
+      items: [
+        {
+          question: "वेबसाइट बनवायला किती वेळ लागतो?",
+          answer:
+            "बहुतेक वन-पेज बिझनेस वेबसाइट, लँडिंग पेज किंवा डिजिटल लग्नपत्रिका ५ ते १० दिवसांत पूर्ण होतात (सर्व माहिती आणि फोटो मिळाल्यानंतर). मोठ्या वेबसाइटला थोडा अधिक वेळ लागू शकतो.",
+        },
+        {
+          question: "सुरुवात करण्यासाठी मला काय पाठवावे लागेल?",
+          answer:
+            "फक्त तुमच्या ब्रँड किंवा कार्यक्रमाचे नाव, वेबसाइटवर दाखवायची थोडी माहिती, उपलब्ध फोटो किंवा लोगो आणि संपर्क तपशील पाठवा. बाकी मांडणी आपण एकत्र ठरवू.",
+        },
+        {
+          question: "माझी वेबसाइट मोबाइलवर पण छान दिसेल का?",
+          answer:
+            "होय नक्की! प्रत्येक वेबसाइट मोबाइल, टॅबलेट आणि लॅपटॉपवर तपासून बनवली जाते जेणेकरून सगळ्यांना चांगला अनुभव मिळेल.",
+        },
+        {
+          question: "डिझाइन पाहिल्यावर काही बदल सांगता येतील का?",
+          answer:
+            "नक्कीच. अंतिम लिंक देण्यापूर्वी आपण ड्राफ्ट वेबसाइट एकत्र पाहतो आणि तुम्ही मजकूर, फोटो, रंग किंवा जागेबद्दल हवे ते बदल सांगू शकता.",
+        },
+        {
+          question:
+            "तुम्ही लॉगिन, डेटाबेस किंवा पेमेंटसारखे बॅकएंड फीचर्स पण बनवता का?",
+          answer:
+            "मी मुख्यतः वेबसाइट डिझाइन आणि फ्रंटएंड डेव्हलपमेंट करते. जर तुमच्या प्रोजेक्टला लॉगिन, डेटाबेस किंवा पेमेंटसारख्या बॅकएंड सुविधांची गरज असेल, तर मी बॅकएंड डेव्हलपरसोबत समन्वय साधून ते पूर्ण करून देऊ शकते.",
+        },
+      ],
+    },
+    contact: {
+      eyebrow: "संपर्क करा",
+      titleStart: "तुमचा वेबसाइट",
+      titleAccent: "प्रोजेक्ट सुरू करा",
+      subtitle:
+        "एखादी वेबसाइट कल्पना किंवा काम आहे का? WhatsApp, Instagram DM किंवा ईमेलवर मेसेज करा — आपण बोलूया.",
+      availableBadge: "नवीन प्रोजेक्ट्ससाठी उपलब्ध",
+      panelHeading: "तुमची कल्पना ऑनलाइन आणायला तयार आहात?",
+      panelText:
+        "थेट WhatsApp, Instagram DM किंवा ईमेलवर बोला. कोणतीही औपचारिकता नाही — फक्त तुमच्या वेबसाइटबद्दल एक सोपी चर्चा.",
+      whatsappBtn: "WhatsApp चॅट",
+      instagramBtn: "Instagram DM",
+      formEyebrow: "मेसेज पाठवा",
+      formHeading: "तुमच्या प्रोजेक्टबद्दल सांगा",
+      nameLabel: "तुमचे नाव",
+      namePlaceholder: "उदा. प्रिया शर्मा",
+      emailLabel: "ईमेल पत्ता",
+      emailPlaceholder: "you@example.com",
+      messageLabel: "प्रोजेक्टची माहिती",
+      messagePlaceholder:
+        "तुम्हाला कोणत्या प्रकारची वेबसाइट हवी आहे? (व्यवसाय, लग्नपत्रिका, लँडिंग पेज, पोर्टफोलियो...)",
+      submitBtn: "मेसेज पाठवा",
+      formHelper: "तुमचे ईमेल अ‍ॅप उघडेल — पत्ता:",
+      emailWord: "ईमेल",
+      rowNotes: {
+        whatsapp: "सर्वात जलद उत्तरासाठी WhatsApp करा.",
+        email: "सविस्तर माहितीसाठी सर्वोत्तम पर्याय.",
+        instagram: "छोट्या प्रश्नांसाठी आणि अपडेट्ससाठी DM करा.",
+        linkedin: "प्रोफेशनल ओळखीसाठी जोडून घ्या.",
+      },
+    },
+    footer: {
+      badge: "फ्रीलान्स प्रोजेक्ट्ससाठी उपलब्ध",
+      ctaStart: "चला काहीतरी खास",
+      ctaAccent: "बनवूया.",
+      description:
+        "व्यवसाय, ब्रँड्स आणि खास क्षणांसाठी आधुनिक व रिस्पॉन्सिव्ह वेबसाइट्स — स्वच्छ रचना आणि विचारपूर्वक डिझाइनसह.",
+      navHeading: "नेव्हिगेशन",
+      connectHeading: "संपर्क साधा",
+      tagline: "काळजीपूर्वक डिझाइन केलेले. उद्देशाने तयार केलेले.",
+      positioning: "वेबसाइट डिझाइन आणि फ्रंटएंड डेव्हलपमेंट",
+      backToTop: "वर जा",
+    },
+    notFound: {
+      badge: "त्रुटी 404 · पेज सापडले नाही",
+      titleStart: "हे पेज सध्या",
+      titleAccent: "सापडले नाही.",
+      description:
+        "तुम्ही उघडलेली लिंक चुकीची असू शकते किंवा काढून टाकली आहे. चला पुन्हा पोर्टफोलियोवर जाऊया.",
+      backHomeBtn: "होमवर परत जा",
+      viewCaseStudyBtn: "लाइव्ह केस स्टडी पहा",
+      jumpLabel: "किंवा थेट येथे जा",
+    },
+  },
+};

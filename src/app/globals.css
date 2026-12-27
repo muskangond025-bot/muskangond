@@ -1,26 +1,261 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --canvas: #faf9f6;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --obsidian: #0f172a;
+  --obsidian-deep: #0b1120;
+  --ink: #0f172a;
+  --copy-secondary: #3d4b60;
+  --copy-muted: #526176;
+  --copy-on-dark: #b3bfd0;
+  --stroke: #cbd2dc;
+  --stroke-on-dark: #3c485f;
+  --brand-violet: #6d28d9;
+  --brand-violet-hover: #5b21b6;
+  --brand-lavender: #e8e0ff;
+  --brand-lavender-soft: #f3efff;
+  --grid-line: rgba(15, 23, 42, 0.042);
+  --dot-color: rgba(15, 23, 42, 0.09);
+  --watermark-stroke: rgba(109, 40, 217, 0.22);
+  --scrollbar-thumb: #c4b5fd;
+  --nav-pill-bg: #0f172a;
+  --nav-pill-border: rgba(60, 72, 95, 0.25);
+}
+
+html.dark {
+  --canvas: #0b0f1c;
+  --surface: #131a2b;
+  --surface-elevated: #182036;
+  --obsidian: #070a14;
+  --obsidian-deep: #050810;
+  --ink: #f4f2fb;
+  --copy-secondary: #c4cce0;
+  --copy-muted: #93a0ba;
+  --copy-on-dark: #b3bfd0;
+  --stroke: #28324b;
+  --stroke-on-dark: #2c3854;
+  --brand-violet: #8b5cf6;
+  --brand-violet-hover: #7c3aed;
+  --brand-lavender: #2a1e4d;
+  --brand-lavender-soft: rgba(139, 92, 246, 0.16);
+  --grid-line: rgba(167, 139, 250, 0.06);
+  --dot-color: rgba(196, 181, 253, 0.14);
+  --watermark-stroke: rgba(196, 181, 253, 0.2);
+  --scrollbar-thumb: #4c1d95;
+  --nav-pill-bg: rgba(24, 32, 54, 0.92);
+  --nav-pill-border: rgba(139, 92, 246, 0.28);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-obsidian: var(--obsidian);
+  --color-obsidian-deep: var(--obsidian-deep);
+  --color-ink: var(--ink);
+  --color-copy-secondary: var(--copy-secondary);
+  --color-copy-muted: var(--copy-muted);
+  --color-copy-on-dark: var(--copy-on-dark);
+  --color-stroke: var(--stroke);
+  --color-stroke-on-dark: var(--stroke-on-dark);
+  --color-brand-violet: var(--brand-violet);
+  --color-brand-violet-hover: var(--brand-violet-hover);
+  --color-brand-lavender: var(--brand-lavender);
+  --color-brand-lavender-soft: var(--brand-lavender-soft);
+
+  --font-sans: var(--font-jakarta), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  --font-wordmark: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), var(--font-devanagari), Georgia, "Times New Roman", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--canvas);
+  color: var(--ink);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-jakarta), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--brand-lavender);
+  color: var(--ink);
+}
+
+/* Thin custom lavender scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 999px;
+  border: 2px solid var(--canvas);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-violet);
+}
+
+section[id] {
+  scroll-margin-top: 2rem;
+}
+
+/* Graph-paper grid texture */
+.bg-graph-grid {
+  background-color: var(--canvas);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 46px 46px;
+}
+
+/* Dot-grid texture */
+.bg-dot-grid {
+  background-color: var(--canvas);
+  background-image: radial-gradient(var(--dot-color) 1.15px, transparent 1.15px);
+  background-size: 26px 26px;
+}
+
+/* Refined thin outlined watermark */
+.watermark-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.25px var(--watermark-stroke);
+}
+
+.watermark-outline-dark {
+  color: transparent;
+  -webkit-text-stroke: 1.25px rgba(196, 181, 253, 0.24);
+}
+
+/* Dark obsidian dot texture (always dark — marquee/contact panel/footer) */
+.bg-obsidian-dots {
+  background-color: #0b101f;
+  background-image: radial-gradient(
+    rgba(199, 176, 245, 0.14) 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+}
+
+/* Subtle editorial scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Infinite marquee ticker */
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Typewriter caret blink */
+@keyframes caretBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.caret-blink {
+  animation: caretBlink 0.9s steps(1) infinite;
+}
+
+/* Clean hidden scrollbar for mobile horizontal swipe carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Floating subtle ambient drift for orbital ring / accents */
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-soft {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+/* Devanagari subtle readability adjustment */
+html[lang="hi"] body,
+html[lang="mr"] body {
+  letter-spacing: 0.005em;
+}
+
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="mr"] h1,
+html[lang="mr"] h2 {
+  line-height: 1.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .marquee-track,
+  .caret-blink,
+  .animate-float-soft {
+    animation: none !important;
+  }
 }
