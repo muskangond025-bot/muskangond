@@ -22,13 +22,39 @@ export async function generateMetadata({
 
   if (!project) {
     return {
-      title: `Project Not Found — ${siteConfig.brandName}`,
+      title: `Project Not Found — ${siteConfig.creatorName}`,
     };
   }
 
+  const title = `${project.name} — ${siteConfig.creatorName}`;
+  const description = project.shortDescription;
+  const url = `/projects/${project.slug}`;
+
   return {
-    title: `${project.name} — ${siteConfig.brandName}`,
-    description: project.shortDescription,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: siteConfig.creatorName,
+      type: "article",
+      locale: "en_IN",
+      images: [
+        {
+          url: project.featuredImage.src,
+          width: project.featuredImage.width ?? 1420,
+          height: project.featuredImage.height ?? 900,
+          alt: project.featuredImage.alt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [project.featuredImage.src],
+    },
   };
 }
 
