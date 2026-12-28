@@ -67,16 +67,27 @@ export const metadata: Metadata = {
     title: "Muskan Gond — Website Design & Frontend Development",
     description:
       "Modern, responsive websites and frontends for businesses, brands, and special moments. Open for freelance projects.",
-    url: "/",
+    url: "https://muskangond.vercel.app",
     siteName: "Muskan Gond",
     type: "website",
     locale: "en_IN",
+    images: [
+      {
+        url: "https://muskangond.vercel.app/og-image.jpg",
+        secureUrl: "https://muskangond.vercel.app/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "Muskan Gond — Website Design & Frontend Development",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Muskan Gond — Website Design & Frontend Development",
     description:
       "Modern, responsive websites and frontends for businesses, brands, and special moments.",
+    images: ["https://muskangond.vercel.app/og-image.jpg"],
   },
 };
 

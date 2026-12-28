@@ -28,7 +28,12 @@ export async function generateMetadata({
 
   const title = `${project.name} — ${siteConfig.creatorName}`;
   const description = project.shortDescription;
-  const url = `/projects/${project.slug}`;
+  const url = `https://muskangond.vercel.app/projects/${project.slug}`;
+  const ogImageUrl =
+    project.slug === "forever-together"
+      ? "https://muskangond.vercel.app/og-forever-together.jpg"
+      : `https://muskangond.vercel.app${project.featuredImage.src}`;
+  const ogImageType = ogImageUrl.endsWith(".jpg") ? "image/jpeg" : "image/png";
 
   return {
     title,
@@ -42,9 +47,11 @@ export async function generateMetadata({
       locale: "en_IN",
       images: [
         {
-          url: project.featuredImage.src,
-          width: project.featuredImage.width ?? 1420,
-          height: project.featuredImage.height ?? 900,
+          url: ogImageUrl,
+          secureUrl: ogImageUrl,
+          width: 1200,
+          height: 630,
+          type: ogImageType,
           alt: project.featuredImage.alt,
         },
       ],
@@ -53,7 +60,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [project.featuredImage.src],
+      images: [ogImageUrl],
     },
   };
 }

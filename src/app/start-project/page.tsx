@@ -12,16 +12,27 @@ export const metadata: Metadata = {
     title: `Start Your Project — ${siteConfig.creatorName}`,
     description:
       "Tell me about your business website, wedding invitation, landing page, or portfolio project.",
-    url: "/start-project",
+    url: "https://muskangond.vercel.app/start-project",
     siteName: siteConfig.creatorName,
     type: "website",
     locale: "en_IN",
+    images: [
+      {
+        url: "https://muskangond.vercel.app/og-image.jpg",
+        secureUrl: "https://muskangond.vercel.app/og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "Muskan Gond — Website Design & Frontend Development",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `Start Your Project — ${siteConfig.creatorName}`,
     description:
       "Tell me about your website project directly inside Muskan Gond's portfolio.",
+    images: ["https://muskangond.vercel.app/og-image.jpg"],
   },
 };
 
