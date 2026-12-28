@@ -32,7 +32,7 @@ function isRateLimited(ip: string, now: number): boolean {
   return hits.length >= MAX_REQUESTS_PER_IP;
 }
 
-function recordSuccessfulSubmission(ip: string, now: number): void {
+function recordValidatedSubmission(ip: string, now: number): void {
   if (process.env.NODE_ENV === "development") return;
   const hits = (ipBuckets.get(ip) ?? []).filter(
     (time) => now - time < RATE_LIMIT_WINDOW_MS
@@ -71,8 +71,7 @@ function formatIstTimestamp(date: Date): string {
   }).format(date);
 }
 
-function buildWeb3FormsPayload(
-  accessKey: string,
+function buildWeb3FormsFields(
   data: ValidatedEnquiry,
   referenceId: string,
   submittedAt: string
@@ -112,8 +111,7 @@ function buildWeb3FormsPayload(
     ? EN_ENQUIRY_LABELS.timelines[data.timeline]
     : "Not specified";
 
-  const basePayload = {
-    access_key: accessKey,
+  const baseFields: Record<string, string> = {
     subject: `New Enquiry: ${data.fullName} (${websiteTypeLabel}) [${referenceId}]`,
     from_name: "Muskan Gond Portfolio",
     replyto: data.email,
@@ -127,14 +125,14 @@ function buildWeb3FormsPayload(
 
   if (isQuick) {
     return {
-      ...basePayload,
+      ...baseFields,
       Source: "Homepage Quick Contact Form",
       message: data.projectDescription,
     };
   }
 
   return {
-    ...basePayload,
+    ...baseFields,
     Source: "/start-project Multi-Step Enquiry",
     "Contact Number": data.formattedPhone,
     "Business / Brand": data.brandName || "Not provided",
@@ -148,6 +146,16 @@ function buildWeb3FormsPayload(
   };
 }
 
+/**
+ * Server-side validation, spam protection, duplicate detection & rate limiting.
+ *
+ * NOTE: Web3Forms' Free plan blocks server-side POST requests from Node/Vercel
+ * with Cloudflare HTTP 403. Therefore this route validates and formats the
+ * submission, returning `web3Fields` so the browser posts directly to
+ * `https://api.web3forms.com/submit` using the public routing key
+ * (`NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`), which Web3Forms explicitly designs
+ * for client-side use.
+ */
 export async function POST(request: Request) {
   const contentType = request.headers.get("content-type") ?? "";
   if (!contentType.includes("application/json")) {
@@ -195,6 +203,7 @@ export async function POST(request: Request) {
   if (isHoneypotTriggered || isTooFast) {
     return NextResponse.json({
       ok: true,
+      spamFiltered: true,
       referenceId: `MWS-${String(now).slice(-6)}`,
     });
   }
@@ -241,10 +250,11 @@ export async function POST(request: Request) {
     );
   }
 
-  // Web3Forms access key MUST stay strictly server-side (never exposed to browser)
-  const accessKey = process.env.WEB3FORMS_ACCESS_KEY;
+  // Check public Web3Forms routing key is configured (either env var accepted)
+  const accessKey =
+    process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY ||
+    process.env.WEB3FORMS_ACCESS_KEY;
   if (!accessKey) {
-    // Undo fingerprint lock so retrying works once configured
     recentFingerprints.delete(fingerprint);
     return NextResponse.json(
       {
@@ -256,57 +266,20 @@ export async function POST(request: Request) {
     );
   }
 
+  recordValidatedSubmission(clientIp, now);
+
   const referenceId = `MWS-${now.toString(36).toUpperCase().slice(-6)}`;
   const submittedAt = formatIstTimestamp(new Date(now));
-  const payload = buildWeb3FormsPayload(
-    accessKey,
-    enquiry,
+  const web3Fields = buildWeb3FormsFields(enquiry, referenceId, submittedAt);
+
+  return NextResponse.json({
+    ok: true,
     referenceId,
-    submittedAt
-  );
-
-  try {
-    const web3Res = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify(payload),
-    });
-
-    const result = (await web3Res.json().catch(() => ({}))) as {
-      success?: boolean;
-      message?: string;
-    };
-
-    if (!web3Res.ok || result.success !== true) {
-      recentFingerprints.delete(fingerprint);
-      console.error("Web3Forms API error:", web3Res.status, result.message);
-      return NextResponse.json(
-        {
-          ok: false,
-          code: "SEND_FAILED",
-          error:
-            "Unable to deliver your enquiry right now. Please try again or reach out on WhatsApp.",
-        },
-        { status: 502 }
-      );
-    }
-
-    recordSuccessfulSubmission(clientIp, now);
-    return NextResponse.json({ ok: true, referenceId });
-  } catch (error) {
-    recentFingerprints.delete(fingerprint);
-    console.error("Web3Forms send exception:", error);
-    return NextResponse.json(
-      {
-        ok: false,
-        code: "SEND_FAILED",
-        error:
-          "Unable to deliver your enquiry right now. Please try again or reach out on WhatsApp.",
-      },
-      { status: 502 }
-    );
-  }
+    web3Fields,
+    /**
+     * Web3Forms requires direct browser POST on the free plan.
+     * access_key is a public form routing key designed for client-side use.
+     */
+    deliveryUrl: "https://api.web3forms.com/submit",
+  });
 }

@@ -65,6 +65,9 @@ export default function Contact() {
         ok?: boolean;
         code?: string;
         referenceId?: string;
+        spamFiltered?: boolean;
+        deliveryUrl?: string;
+        web3Fields?: Record<string, string>;
         error?: string;
       };
 
@@ -75,6 +78,46 @@ export default function Contact() {
           setErrorCode("GENERIC");
           setErrorCustom(payload.error || "");
         }
+        return;
+      }
+
+      // Honeypot/bot silently handled by server
+      if (payload.spamFiltered) {
+        setSentRefId(payload.referenceId ?? "MWS-NEW");
+        return;
+      }
+
+      const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+      if (!accessKey || !payload.web3Fields) {
+        setErrorCode("NOT_CONFIGURED");
+        return;
+      }
+
+      // Web3Forms free tier blocks server-side calls (Cloudflare 403),
+      // so submit the server-validated payload directly from the browser.
+      const web3Res = await fetch(
+        payload.deliveryUrl || "https://api.web3forms.com/submit",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            access_key: accessKey,
+            ...payload.web3Fields,
+          }),
+        }
+      );
+
+      const web3Result = (await web3Res.json().catch(() => ({}))) as {
+        success?: boolean;
+        message?: string;
+      };
+
+      if (!web3Res.ok || web3Result.success !== true) {
+        setErrorCode("GENERIC");
+        setErrorCustom(web3Result.message || "");
         return;
       }
 

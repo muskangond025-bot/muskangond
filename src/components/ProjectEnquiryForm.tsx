@@ -236,6 +236,9 @@ export default function ProjectEnquiryForm() {
         ok?: boolean;
         code?: string;
         referenceId?: string;
+        spamFiltered?: boolean;
+        deliveryUrl?: string;
+        web3Fields?: Record<string, string>;
         errors?: EnquiryValidationErrors;
         error?: string;
       };
@@ -269,6 +272,47 @@ export default function ProjectEnquiryForm() {
           setSubmitErrorCode("GENERIC");
           setSubmitErrorCustom(payload.error || "");
         }
+        return;
+      }
+
+      // Honeypot/bot silently handled by server
+      if (payload.spamFiltered) {
+        setSuccessRefId(payload.referenceId ?? "MWS-NEW");
+        scrollToFormTop();
+        return;
+      }
+
+      const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+      if (!accessKey || !payload.web3Fields) {
+        setSubmitErrorCode("NOT_CONFIGURED");
+        return;
+      }
+
+      // Web3Forms free tier blocks server-side calls (Cloudflare 403),
+      // so submit the server-validated payload directly from the browser.
+      const web3Res = await fetch(
+        payload.deliveryUrl || "https://api.web3forms.com/submit",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            access_key: accessKey,
+            ...payload.web3Fields,
+          }),
+        }
+      );
+
+      const web3Result = (await web3Res.json().catch(() => ({}))) as {
+        success?: boolean;
+        message?: string;
+      };
+
+      if (!web3Res.ok || web3Result.success !== true) {
+        setSubmitErrorCode("GENERIC");
+        setSubmitErrorCustom(web3Result.message || "");
         return;
       }
 
