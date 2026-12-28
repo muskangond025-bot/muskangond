@@ -140,6 +140,22 @@ export default function Contact() {
     loadedAtRef.current = 0;
   };
 
+  // Auto-reset the success card after 6 seconds so returning visitors see a fresh form
+  useEffect(() => {
+    if (!sentRefId) return;
+    const timer = setTimeout(() => {
+      setName("");
+      setEmail("");
+      setMessage("");
+      setHoneypot("");
+      setErrorCode(null);
+      setErrorCustom("");
+      setSentRefId(null);
+      loadedAtRef.current = 0;
+    }, 6000);
+    return () => clearTimeout(timer);
+  }, [sentRefId]);
+
   return (
     <section
       id="contact"
@@ -308,6 +324,7 @@ export default function Contact() {
                     </button>
                     <Link
                       href="/start-project"
+                      onClick={handleReset}
                       className="rounded-full bg-brand-violet px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-violet-hover"
                     >
                       {t.startProjectBtn} →

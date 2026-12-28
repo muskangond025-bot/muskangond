@@ -50,6 +50,7 @@ function buildFingerprint(data: ValidatedEnquiry): string {
 }
 
 function isDuplicate(fingerprint: string, now: number): boolean {
+  if (process.env.NODE_ENV === "development") return false;
   for (const [key, timestamp] of recentFingerprints.entries()) {
     if (now - timestamp > DUPLICATE_WINDOW_MS) {
       recentFingerprints.delete(key);
