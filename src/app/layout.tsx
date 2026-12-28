@@ -101,6 +101,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={`${plusJakartaSans.variable} ${spaceGrotesk.variable} ${outfit.variable} ${playfairDisplay.variable} ${notoDevanagari.variable} antialiased`}
     >

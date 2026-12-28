@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import HeroShowcaseCard from "@/components/HeroShowcaseCard";
 import { usePreferences } from "@/components/PreferencesProvider";
 import TypewriterRole from "@/components/TypewriterRole";
@@ -73,8 +74,8 @@ export default function Hero() {
                 </span>
               </a>
 
-              <a
-                href="#contact"
+              <Link
+                href="/start-project"
                 className="inline-flex items-center gap-2 rounded-full bg-gradient-to-b from-[#7c3aed] to-brand-violet px-6 py-3 text-sm font-semibold text-white shadow-[0_14px_30px_-10px_rgba(109,40,217,0.5)] transition-all duration-200 hover:-translate-y-0.5 hover:from-brand-violet hover:to-brand-violet-hover"
               >
                 <svg
@@ -92,7 +93,7 @@ export default function Hero() {
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
                 </svg>
                 {t.getInTouch}
-              </a>
+              </Link>
             </div>
 
             {/* 5 Quick-contact icons (WhatsApp first for fast client chats) */}

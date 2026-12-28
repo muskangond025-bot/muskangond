@@ -143,6 +143,7 @@ export type TranslationDict = {
     availableBadge: string;
     panelHeading: string;
     panelText: string;
+    startProjectBtn: string;
     whatsappBtn: string;
     instagramBtn: string;
     formEyebrow: string;
@@ -154,7 +155,15 @@ export type TranslationDict = {
     messageLabel: string;
     messagePlaceholder: string;
     submitBtn: string;
+    submittingBtn: string;
     formHelper: string;
+    quickSuccessTitle: string;
+    quickSuccessText: string;
+    quickSendAnother: string;
+    quickFullFormHint: string;
+    quickNotConfigured: string;
+    quickErrorGeneric: string;
+    quickErrorNetwork: string;
     emailWord: string;
     rowNotes: {
       whatsapp: string;
@@ -530,6 +539,7 @@ export const translations: Record<Language, TranslationDict> = {
       panelHeading: "Ready to bring your idea online?",
       panelText:
         "Reach out directly on WhatsApp, Instagram DM, or email. No spam, no obligation — just a friendly conversation about your website.",
+      startProjectBtn: "Start Your Project",
       whatsappBtn: "WhatsApp Chat",
       instagramBtn: "Instagram DM",
       formEyebrow: "Send a Message",
@@ -542,7 +552,19 @@ export const translations: Record<Language, TranslationDict> = {
       messagePlaceholder:
         "What kind of website do you need? (business, wedding invitation, landing page, portfolio...)",
       submitBtn: "Send Enquiry",
-      formHelper: "Opens your email app addressed to",
+      submittingBtn: "Sending...",
+      formHelper: "Sent privately straight to",
+      quickSuccessTitle: "Message sent!",
+      quickSuccessText:
+        "Thank you for reaching out. I'll review your message and reply personally within 24 hours.",
+      quickSendAnother: "Send another message",
+      quickFullFormHint: "Need to share detailed requirements?",
+      quickNotConfigured:
+        "Direct email sending is almost ready — please message me on WhatsApp or email hello.muskanwebstudio@gmail.com for now.",
+      quickErrorGeneric:
+        "Couldn't send your message right now. Please try again or reach out on WhatsApp.",
+      quickErrorNetwork:
+        "Network error — please check your internet connection and try again.",
       emailWord: "Email",
       rowNotes: {
         whatsapp: "Fastest reply for website enquiries and project chats.",
@@ -923,6 +945,7 @@ export const translations: Record<Language, TranslationDict> = {
       panelHeading: "अपना आइडिया ऑनलाइन लाने के लिए तैयार?",
       panelText:
         "सीधे WhatsApp, Instagram DM या ईमेल पर बात करें। कोई झंझट नहीं — बस आपकी वेबसाइट पर एक सीधी और फ्रेंडली बातचीत।",
+      startProjectBtn: "अपना प्रोजेक्ट शुरू करें",
       whatsappBtn: "WhatsApp चैट",
       instagramBtn: "Instagram DM",
       formEyebrow: "मैसेज भेजें",
@@ -935,7 +958,18 @@ export const translations: Record<Language, TranslationDict> = {
       messagePlaceholder:
         "आपको किस तरह की वेबसाइट चाहिए? (बिज़नेस, शादी का कार्ड, लैंडिंग पेज, पोर्टफोलियो...)",
       submitBtn: "मैसेज भेजें",
-      formHelper: "आपका ईमेल ऐप खुलेगा — पता:",
+      submittingBtn: "भेजा जा रहा है...",
+      formHelper: "सीधे और प्राइवेट रूप से यहाँ भेजा जाएगा:",
+      quickSuccessTitle: "मैसेज मिल गया!",
+      quickSuccessText:
+        "संपर्क करने के लिए धन्यवाद। मैं आपका मैसेज पढ़कर 24 घंटे के अंदर जवाब दूंगी।",
+      quickSendAnother: "एक और मैसेज भेजें",
+      quickFullFormHint: "पूरी प्रोजेक्ट डिटेल भेजनी है?",
+      quickNotConfigured:
+        "ईमेल सर्विस अभी सेटअप हो रही है — तब तक कृपया WhatsApp या hello.muskanwebstudio@gmail.com पर मैसेज करें।",
+      quickErrorGeneric:
+        "अभी मैसेज भेजा नहीं जा सका। कृपया दोबारा कोशिश करें या WhatsApp पर बात करें।",
+      quickErrorNetwork: "इंटरनेट कनेक्शन चेक करके दोबारा कोशिश करें।",
       emailWord: "ईमेल",
       rowNotes: {
         whatsapp: "सबसे तेज़ जवाब के लिए WhatsApp करें।",
@@ -1315,6 +1349,7 @@ export const translations: Record<Language, TranslationDict> = {
       panelHeading: "तुमची कल्पना ऑनलाइन आणायला तयार आहात?",
       panelText:
         "थेट WhatsApp, Instagram DM किंवा ईमेलवर बोला. कोणतीही औपचारिकता नाही — फक्त तुमच्या वेबसाइटबद्दल एक सोपी चर्चा.",
+      startProjectBtn: "तुमचा प्रोजेक्ट सुरू करा",
       whatsappBtn: "WhatsApp चॅट",
       instagramBtn: "Instagram DM",
       formEyebrow: "मेसेज पाठवा",
@@ -1327,7 +1362,18 @@ export const translations: Record<Language, TranslationDict> = {
       messagePlaceholder:
         "तुम्हाला कोणत्या प्रकारची वेबसाइट हवी आहे? (व्यवसाय, लग्नपत्रिका, लँडिंग पेज, पोर्टफोलियो...)",
       submitBtn: "मेसेज पाठवा",
-      formHelper: "तुमचे ईमेल अ‍ॅप उघडेल — पत्ता:",
+      submittingBtn: "पाठवत आहे...",
+      formHelper: "थेट आणि खाजगीपणे येथे पाठवले जाईल:",
+      quickSuccessTitle: "मेसेज मिळाला!",
+      quickSuccessText:
+        "संपर्क केल्याबद्दल धन्यवाद. मी तुमचा मेसेज पाहून २४ तासांच्या आत उत्तर देईन.",
+      quickSendAnother: "आणखी एक मेसेज पाठवा",
+      quickFullFormHint: "सविस्तर प्रोजेक्ट माहिती द्यायची आहे?",
+      quickNotConfigured:
+        "ईमेल सेवा सध्या सेटअप होत आहे — तोपर्यंत कृपया WhatsApp किंवा hello.muskanwebstudio@gmail.com वर मेसेज करा.",
+      quickErrorGeneric:
+        "सध्या मेसेज पाठवता आला नाही. कृपया पुन्हा प्रयत्न करा किंवा WhatsApp वर बोला.",
+      quickErrorNetwork: "इंटरनेट कनेक्शन तपासून पुन्हा प्रयत्न करा.",
       emailWord: "ईमेल",
       rowNotes: {
         whatsapp: "सर्वात जलद उत्तरासाठी WhatsApp करा.",

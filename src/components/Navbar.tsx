@@ -250,33 +250,18 @@ export default function Navbar({
               aria-hidden="true"
             />
 
-            {isSubpage ? (
-              <Link
-                href="/#contact"
-                className="group ml-0.5 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-brand-violet px-4 py-2 text-[13px] font-semibold text-white transition-all duration-200 hover:bg-brand-violet-hover"
+            <Link
+              href="/start-project"
+              className="group ml-0.5 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-brand-violet px-4 py-2 text-[13px] font-semibold text-white transition-all duration-200 hover:bg-brand-violet-hover"
+            >
+              {t.letsTalk}
+              <span
+                aria-hidden="true"
+                className="transition-transform duration-200 group-hover:translate-x-0.5"
               >
-                {t.letsTalk}
-                <span
-                  aria-hidden="true"
-                  className="transition-transform duration-200 group-hover:translate-x-0.5"
-                >
-                  →
-                </span>
-              </Link>
-            ) : (
-              <a
-                href="#contact"
-                className="group ml-0.5 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-brand-violet px-4 py-2 text-[13px] font-semibold text-white transition-all duration-200 hover:bg-brand-violet-hover"
-              >
-                {t.letsTalk}
-                <span
-                  aria-hidden="true"
-                  className="transition-transform duration-200 group-hover:translate-x-0.5"
-                >
-                  →
-                </span>
-              </a>
-            )}
+                →
+              </span>
+            </Link>
           </nav>
         </div>
 
@@ -393,13 +378,13 @@ export default function Navbar({
           </ul>
 
           <div className="mt-3 border-t border-stroke-on-dark/60 pt-3">
-            <a
-              href={isSubpage ? "/#contact" : "#contact"}
+            <Link
+              href="/start-project"
               onClick={() => setMenuOpen(false)}
               className="flex w-full items-center justify-center gap-2 rounded-full bg-brand-violet px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-violet-hover"
             >
               {t.letsTalk} →
-            </a>
+            </Link>
           </div>
         </nav>
       )}

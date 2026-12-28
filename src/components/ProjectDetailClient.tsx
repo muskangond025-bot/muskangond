@@ -5,7 +5,6 @@ import { usePreferences } from "@/components/PreferencesProvider";
 import ProjectGallery from "@/components/ProjectGallery";
 import Reveal from "@/components/Reveal";
 import type { Project } from "@/data/portfolio";
-import { siteConfig } from "@/data/portfolio";
 import { translations } from "@/data/translations";
 
 type ProjectDetailClientProps = {
@@ -70,7 +69,7 @@ export default function ProjectDetailClient({
               </a>
 
               <Link
-                href="/#contact"
+                href="/start-project"
                 className="inline-flex items-center rounded-full border border-stroke bg-surface px-6 py-3 text-sm font-semibold text-ink transition-colors hover:border-brand-violet hover:text-brand-violet"
               >
                 {root.nav.letsTalk}
@@ -184,12 +183,12 @@ export default function ProjectDetailClient({
               {d.ctaText}
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <a
-                href={`mailto:${siteConfig.contactEmail}`}
+              <Link
+                href="/start-project"
                 className="inline-flex items-center rounded-full bg-brand-violet px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-violet-hover"
               >
-                {d.sendEmailBtn} →
-              </a>
+                {root.contact.startProjectBtn} →
+              </Link>
               <Link
                 href="/#contact"
                 className="inline-flex items-center rounded-full border border-stroke-on-dark px-7 py-3 text-sm font-semibold text-white transition-colors hover:border-brand-violet hover:bg-white/10"
