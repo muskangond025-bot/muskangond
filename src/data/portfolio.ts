@@ -395,6 +395,210 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "sarvadnya-generator",
+    name: "Sarvadnya Generator",
+    category: "Business Website",
+    projectType: "Industrial & Rental Website",
+    shortDescription:
+      "A high-impact silent generator rental website (5–250 kVA) with a 4-scene hero story, multi-language switcher, fleet catalog filters, quote cart, service coverage, FAQ, and mobile view.",
+    description:
+      "Sarvadnya Generator is a bold business website built for a silent diesel and portable generator rental service across Nashik and Maharashtra. It presents real power solutions for weddings, festivals, hospitals, and industrial sites through a 4-scene hero story, sticky solution cards, capacity-filtered fleet catalog with comparison table, quote cart, WhatsApp CTAs, FAQ accordion, and animated delivery truck footer.",
+    technologies: ["Next.js", "Three.js", "Responsive Design"],
+    liveUrl: "https://sarvadnya-generator-frontend.vercel.app/",
+    liveDisplayUrl: "sarvadnya-generator-frontend.vercel.app",
+    featuredImage: {
+      id: "hero",
+      label: "Hero",
+      title: "Rapid Power Restoration Hero",
+      caption:
+        "Dramatic night-venue silent generator hero with floating pill navbar, language switcher, Request Quote button, and quick WhatsApp CTA.",
+      src: "/images/sarvadnya-generator/hero.jpg",
+      alt: "Sarvadnya Generator hero section showing orange silent generator truck at a wedding venue with Book Now and Call Now buttons",
+      width: 1440,
+      height: 900,
+    },
+    supportingImages: [
+      {
+        id: "fleet",
+        label: "Fleet",
+        title: "Industrial Generator Fleet Page",
+        caption:
+          "Dedicated /generators showcase featuring orange/slate industrial hero, capacity filters (5–250 kVA), quote cards, and side-by-side comparison table.",
+        src: "/images/sarvadnya-generator/fleet.jpg",
+        alt: "Sarvadnya Generator fleet page showing orange and dark grey industrial silent DG set and Browse Generators CTA",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "solutions",
+        label: "Solutions",
+        title: "Event & Industrial Power Solutions",
+        caption:
+          "Scroll-driven showcase highlighting generator sizing and specs tailored for weddings, grand festivals, and industrial projects.",
+        src: "/images/sarvadnya-generator/solutions.jpg",
+        alt: "Sarvadnya Generator power solutions section with event and industrial spec cards",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "mobile",
+        label: "Mobile",
+        title: "Mobile Responsive Hero",
+        caption:
+          "Clean phone layout preserving the floating logo pill, language dropdown, cart button, Book Now / Call Now CTAs, and WhatsApp action.",
+        src: "/images/sarvadnya-generator/mobile.jpg",
+        alt: "Sarvadnya Generator mobile responsive screen framed in a phone mockup showing Book Now and Call Now buttons",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "footer",
+        label: "Footer",
+        title: "String Lights & Delivery Truck Footer",
+        caption:
+          "Warm footer with quick links, Nashik contact info, newsletter signup, and an animated Tata 1109 generator truck rolling along the bottom strip.",
+        src: "/images/sarvadnya-generator/footer.jpg",
+        alt: "Sarvadnya Generator footer with links, contact details, and animated delivery truck",
+        width: 1440,
+        height: 900,
+      },
+    ],
+    features: [
+      {
+        title: "4-Scene Hero Story & Floating Nav",
+        detail:
+          "Interactive 4-scene storytelling banner paired with a floating pill navbar, language selector, quote cart, and direct Call / WhatsApp actions.",
+      },
+      {
+        title: "Solutions Showcase & Trust Cards",
+        detail:
+          "Scroll-driven power solution switcher for weddings, festivals, and industry plus transparent assurance cards and dark accordion features.",
+      },
+      {
+        title: "Filterable Generator Fleet Catalog",
+        detail:
+          "Dedicated /generators page with kVA capacity filters (5–250 kVA), Add to Quote buttons, WhatsApp enquiry links, and unit comparison table.",
+      },
+      {
+        title: "3-Step Enquiry Process & FAQ",
+        detail:
+          "Clear step switcher explaining how sizing and quotation work, supported by an expandable 4-question FAQ section.",
+      },
+      {
+        title: "Regional Coverage & Service Map",
+        detail:
+          "Three-region selector covering Nashik/MIDC, North Maharashtra, and statewide coverage paired with a 3D pin graphic.",
+      },
+      {
+        title: "Animated Delivery Truck Footer",
+        detail:
+          "Branded footer combining quick links, newsletter signup, contact details, and a rolling silent generator delivery truck animation.",
+      },
+    ],
+  },
+  {
+    slug: "make-my-vid",
+    name: "Make My Vid",
+    category: "Creative Agency Website",
+    projectType: "Interactive 3D Portfolio",
+    shortDescription:
+      "A bold 3D creative video studio website featuring an interactive Sony α7 III camera model, 3D Rubik's cube gallery, 10-service universe, eye-tracking FAQ, and 3D footer mascot.",
+    description:
+      "Make My Vid is an expressive creative studio website designed for a video production and editing agency. It blends jet-black and warm stone sections with neon lime highlights, an interactive rotatable 3D Sony α7 III camera, a 3D Rubik's cube showcase, a 10-service interactive selector, sector deck, client testimonials, a pupil-tracking eye FAQ panel, and an animated 3D dog mascot in the footer.",
+    technologies: ["Next.js", "Three.js / WebGL", "Interactive 3D"],
+    liveUrl: "https://make-my-video.vercel.app/",
+    liveDisplayUrl: "make-my-video.vercel.app",
+    featuredImage: {
+      id: "hero",
+      label: "3D Camera",
+      title: "Interactive 3D Sony α7 III Hero",
+      caption:
+        "Real-time WebGL 3D camera model users can drag to rotate, with live headline text displayed right on the camera's LCD screen.",
+      src: "/images/make-my-vid/hero.jpg",
+      alt: "Make My Vid interactive 3D Sony alpha 7 III camera hero showing Escalate Your text on the camera LCD screen",
+      width: 1440,
+      height: 900,
+    },
+    supportingImages: [
+      {
+        id: "cube",
+        label: "3D Cube",
+        title: "3D Rubik's Cube Frame Gallery",
+        caption:
+          "Warm stone showcase combining a floating 3D Rubik's cube photo gallery with numbered featured video case studies.",
+      src: "/images/make-my-vid/cube.jpg",
+        alt: "Make My Vid 3D Rubik's cube gallery next to featured case study list",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "services",
+        label: "Services",
+        title: "Creative Universe Service Switcher",
+        caption:
+          "Interactive 10-service list spanning corporate AVs, remote editing, live telecasts, brand campaigns, and creative direction.",
+        src: "/images/make-my-vid/services.jpg",
+        alt: "Make My Vid Creative Universe interactive 10-service selector and preview card",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "faq",
+        label: "FAQ",
+        title: "Pupil-Tracking Eye FAQ Panel",
+        caption:
+          "High-contrast split FAQ layout pairing a geometric yellow eye graphic with expandable production and workflow questions.",
+        src: "/images/make-my-vid/faq.jpg",
+        alt: "Make My Vid dark split FAQ panel featuring a geometric yellow eye illustration and expandable accordion",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "footer",
+        label: "3D Footer",
+        title: "Animated 3D Mascot Footer",
+        caption:
+          "Clean studio footer featuring a real-time 3D Golden Retriever standing on a studio floor beside crisp navigation links.",
+        src: "/images/make-my-vid/footer.jpg",
+        alt: "Make My Vid footer displaying a 3D Golden Retriever mascot standing in the center",
+        width: 1440,
+        height: 900,
+      },
+    ],
+    features: [
+      {
+        title: "Interactive 3D Sony α7 III Camera",
+        detail:
+          "Drag-to-rotate WebGL GLB camera model in the hero section with dynamic display text rendered on the camera LCD.",
+      },
+      {
+        title: "3D Rubik's Cube & Case Study Archive",
+        detail:
+          "Playful 3D tiled photo cube paired with featured client stories and a dedicated /projects archive with video showcase cards.",
+      },
+      {
+        title: "10-Service Creative Universe",
+        detail:
+          "Interactive service selector covering Corporate AV, Remote Editing, Live Telecast, Brand Campaigns, Scripting, and Creative Direction.",
+      },
+      {
+        title: "Sectors Deck & Client Testimonials",
+        detail:
+          "Multi-column industry showcase deck and client feedback slider highlighting corporate, healthcare, D2C, and CSR productions.",
+      },
+      {
+        title: "Pupil-Tracking Eye FAQ Split Panel",
+        detail:
+          "Memorable editorial accordion paired with an interactive yellow eye illustration covering services, clients, process, and tech.",
+      },
+      {
+        title: "Animated 3D Footer Mascot",
+        detail:
+          "Signature studio closing featuring a real-time animated 3D Golden Retriever model on a minimal stone-toned floor.",
+      },
+    ],
+  },
+  {
     slug: "southern-serenade",
     name: "Southern Serenade",
     category: "Wedding & Event Invitation",

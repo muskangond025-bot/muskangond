@@ -35,7 +35,7 @@ export default function FeaturedWork() {
         {isSingleProject ? (
           <ProjectCard project={projects[0]} variant="featured" />
         ) : (
-          <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((project, index) => (
               <Reveal key={project.slug} delay={index * 70} className="h-full">
                 <ProjectCard project={project} variant="grid" />

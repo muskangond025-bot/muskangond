@@ -475,6 +475,150 @@ export const translations: Record<Language, TranslationDict> = {
           },
         },
       },
+      "sarvadnya-generator": {
+        category: "Business Website",
+        projectType: "Industrial & Rental Website",
+        shortDescription:
+          "A high-impact silent generator rental website (5–250 kVA) with a 4-scene hero story, multi-language switcher, fleet catalog filters, quote cart, service coverage, FAQ, and mobile view.",
+        description:
+          "Sarvadnya Generator is a bold business website built for a silent diesel and portable generator rental service across Nashik and Maharashtra. It presents real power solutions for weddings, festivals, hospitals, and industrial sites through a 4-scene hero story, sticky solution cards, capacity-filtered fleet catalog with comparison table, quote cart, WhatsApp CTAs, FAQ accordion, and animated delivery truck footer.",
+        features: [
+          {
+            title: "4-Scene Hero Story & Floating Nav",
+            detail:
+              "Interactive 4-scene storytelling banner paired with a floating pill navbar, language selector, quote cart, and direct Call / WhatsApp actions.",
+          },
+          {
+            title: "Solutions Showcase & Trust Cards",
+            detail:
+              "Scroll-driven power solution switcher for weddings, festivals, and industry plus transparent assurance cards and dark accordion features.",
+          },
+          {
+            title: "Filterable Generator Fleet Catalog",
+            detail:
+              "Dedicated /generators page with kVA capacity filters (5–250 kVA), Add to Quote buttons, WhatsApp enquiry links, and unit comparison table.",
+          },
+          {
+            title: "3-Step Enquiry Process & FAQ",
+            detail:
+              "Clear step switcher explaining how sizing and quotation work, supported by an expandable 4-question FAQ section.",
+          },
+          {
+            title: "Regional Coverage & Service Map",
+            detail:
+              "Three-region selector covering Nashik/MIDC, North Maharashtra, and statewide coverage paired with a 3D pin graphic.",
+          },
+          {
+            title: "Animated Delivery Truck Footer",
+            detail:
+              "Branded footer combining quick links, newsletter signup, contact details, and a rolling silent generator delivery truck animation.",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "Hero",
+            title: "Rapid Power Restoration Hero",
+            caption:
+              "Dramatic night-venue silent generator hero with floating pill navbar, language switcher, Request Quote button, and quick WhatsApp CTA.",
+          },
+          fleet: {
+            label: "Fleet",
+            title: "Industrial Generator Fleet Page",
+            caption:
+              "Dedicated /generators showcase featuring orange/slate industrial hero, capacity filters (5–250 kVA), quote cards, and side-by-side comparison table.",
+          },
+          solutions: {
+            label: "Solutions",
+            title: "Event & Industrial Power Solutions",
+            caption:
+              "Scroll-driven showcase highlighting generator sizing and specs tailored for weddings, grand festivals, and industrial projects.",
+          },
+          mobile: {
+            label: "Mobile",
+            title: "Mobile Responsive Hero",
+            caption:
+              "Clean phone layout preserving the floating logo pill, language dropdown, cart button, Book Now / Call Now CTAs, and WhatsApp action.",
+          },
+          footer: {
+            label: "Footer",
+            title: "String Lights & Delivery Truck Footer",
+            caption:
+              "Warm footer with quick links, Nashik contact info, newsletter signup, and an animated Tata 1109 generator truck rolling along the bottom strip.",
+          },
+        },
+      },
+      "make-my-vid": {
+        category: "Creative Agency Website",
+        projectType: "Interactive 3D Portfolio",
+        shortDescription:
+          "A bold 3D creative video studio website featuring an interactive Sony α7 III camera model, 3D Rubik's cube gallery, 10-service universe, eye-tracking FAQ, and 3D footer mascot.",
+        description:
+          "Make My Vid is an expressive creative studio website designed for a video production and editing agency. It blends jet-black and warm stone sections with neon lime highlights, an interactive rotatable 3D Sony α7 III camera, a 3D Rubik's cube showcase, a 10-service interactive selector, sector deck, client testimonials, a pupil-tracking eye FAQ panel, and an animated 3D dog mascot in the footer.",
+        features: [
+          {
+            title: "Interactive 3D Sony α7 III Camera",
+            detail:
+              "Drag-to-rotate WebGL GLB camera model in the hero section with dynamic display text rendered on the camera LCD.",
+          },
+          {
+            title: "3D Rubik's Cube & Case Study Archive",
+            detail:
+              "Playful 3D tiled photo cube paired with featured client stories and a dedicated /projects archive with video showcase cards.",
+          },
+          {
+            title: "10-Service Creative Universe",
+            detail:
+              "Interactive service selector covering Corporate AV, Remote Editing, Live Telecast, Brand Campaigns, Scripting, and Creative Direction.",
+          },
+          {
+            title: "Sectors Deck & Client Testimonials",
+            detail:
+              "Multi-column industry showcase deck and client feedback slider highlighting corporate, healthcare, D2C, and CSR productions.",
+          },
+          {
+            title: "Pupil-Tracking Eye FAQ Split Panel",
+            detail:
+              "Memorable editorial accordion paired with an interactive yellow eye illustration covering services, clients, process, and tech.",
+          },
+          {
+            title: "Animated 3D Footer Mascot",
+            detail:
+              "Signature studio closing featuring a real-time animated 3D Golden Retriever model on a minimal stone-toned floor.",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "3D Camera",
+            title: "Interactive 3D Sony α7 III Hero",
+            caption:
+              "Real-time WebGL 3D camera model users can drag to rotate, with live headline text displayed right on the camera's LCD screen.",
+          },
+          cube: {
+            label: "3D Cube",
+            title: "3D Rubik's Cube Frame Gallery",
+            caption:
+              "Warm stone showcase combining a floating 3D Rubik's cube photo gallery with numbered featured video case studies.",
+          },
+          services: {
+            label: "Services",
+            title: "Creative Universe Service Switcher",
+            caption:
+              "Interactive 10-service list spanning corporate AVs, remote editing, live telecasts, brand campaigns, and creative direction.",
+          },
+          faq: {
+            label: "FAQ",
+            title: "Pupil-Tracking Eye FAQ Panel",
+            caption:
+              "High-contrast split FAQ layout pairing a geometric yellow eye graphic with expandable production and workflow questions.",
+          },
+          footer: {
+            label: "3D Footer",
+            title: "Animated 3D Mascot Footer",
+            caption:
+              "Clean studio footer featuring a real-time 3D Golden Retriever standing on a studio floor beside crisp navigation links.",
+          },
+        },
+      },
       "southern-serenade": {
         category: "Wedding & Event Invitation",
         projectType: "Mobile-First Digital Invitation",
@@ -1087,6 +1231,150 @@ export const translations: Record<Language, TranslationDict> = {
             title: "अकाउंट और प्रोफाइल हब",
             caption:
               "Sign In / Create Account, Orders, Wishlist, Alerts और प्रोफाइल सेटिंग्स।",
+          },
+        },
+      },
+      "sarvadnya-generator": {
+        category: "बिज़नेस वेबसाइट",
+        projectType: "इंडस्ट्रियल रेंटल वेबसाइट",
+        shortDescription:
+          "5–250 kVA साइलेंट जनरेटर रेंटल बिज़नेस वेबसाइट — 4-सीन हीरो स्टोरी, भाषा चयन, फ़्लीट कैटलॉग फ़िल्टर, कोट कार्ट, WhatsApp कॉन्टैक्ट और मोबाइल रिस्पॉन्सिव डिज़ाइन के साथ।",
+        description:
+          "Sarvadnya Generator नासिक और महाराष्ट्र की साइलेंट डीज़ल जनरेटर रेंटल कंपनी के लिए बनाई गई बिज़नेस वेबसाइट है। इसमें शादी, फेस्टिवल, अस्पताल और इंडस्ट्रियल साइट्स के लिए पावर सॉल्यूशन, फ़िल्टर वाला जनरेटर कैटलॉग, तुलना टेबल, FAQ और एनिमेटेड डिलीवरी ट्रक फ़ुटर शामिल है।",
+        features: [
+          {
+            title: "4-सीन हीरो स्टोरी और फ्लोटिंग नैवबार",
+            detail:
+              "कहानी-स्टाइल हीरो बैनर, भाषा ड्रॉपडाउन, कोट कार्ट और सीधे कॉल व WhatsApp बटन।",
+          },
+          {
+            title: "पावर सॉल्यूशंस और ट्रस्ट कार्ड्स",
+            detail:
+              "शादी, इवेंट्स और इंडस्ट्री के लिए स्क्रॉल-बेस्ड सॉल्यूशन कार्ड्स और डार्क अकॉर्डियन।",
+          },
+          {
+            title: "फ़िल्टर वाला जनरेटर कैटलॉग",
+            detail:
+              "5–250 kVA क्षमता फ़िल्टर, Add to Quote बटन और तुलना टेबल के साथ /generators पेज।",
+          },
+          {
+            title: "3-स्टेप प्रक्रिया और FAQ",
+            detail:
+              "जरूरत से कोटेशन तक की आसान प्रक्रिया और 4 आम सवालों का अकॉर्डियन।",
+          },
+          {
+            title: "रीजनल कवरेज और सर्विस एरिया",
+            detail:
+              "नासिक/MIDC, नॉर्थ महाराष्ट्र और पूरे राज्य की कवरेज दिखाने वाला सेक्शन।",
+          },
+          {
+            title: "एनिमेटेड ट्रक फ़ुटर",
+            detail:
+              "लिंक्स, न्यूज़लेटर और चलता हुआ साइलेंट जनरेटर ट्रक एनिमेशन।",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "हीरो",
+            title: "पावर रीस्टोरेशन हीरो",
+            caption:
+              "शादी के लॉन पर नारंगी साइलेंट जनरेटर ट्रक, फ्लोटिंग नैवबार और तुरंत कॉल/WhatsApp बटन।",
+          },
+          fleet: {
+            label: "फ़्लीट",
+            title: "इंडस्ट्रियल जनरेटर फ़्लीट पेज",
+            caption:
+              "5–250 kVA फ़िल्टर, कोट कार्ड्स और तुलना टेबल वाला समर्पित पेज।",
+          },
+          solutions: {
+            label: "सॉल्यूशंस",
+            title: "इवेंट और इंडस्ट्रियल सॉल्यूशंस",
+            caption:
+              "शादियों, त्योहारों और इंडस्ट्री के लिए उपयुक्त पावर साइजिंग कार्ड्स।",
+          },
+          mobile: {
+            label: "मोबाइल",
+            title: "मोबाइल रिस्पॉन्सिव व्यू",
+            caption:
+              "फ़ोन पर साफ फ्लोटिंग हेडर, Book Now / Call Now और WhatsApp बटन।",
+          },
+          footer: {
+            label: "फ़ुटर",
+            title: "लाइट्स और एनिमेटेड ट्रक फ़ुटर",
+            caption:
+              "नासिक कॉन्टैक्ट डिटेल्स, न्यूज़लेटर और चलता हुआ डिलीवरी ट्रक।",
+          },
+        },
+      },
+      "make-my-vid": {
+        category: "क्रिएटिव एजेंसी वेबसाइट",
+        projectType: "इंटरैक्टिव 3D पोर्टफोलियो",
+        shortDescription:
+          "एक दमदार 3D वीडियो प्रोडक्शन स्टूडियो वेबसाइट — घूमने वाला 3D Sony α7 III कैमरा, 3D रूबिक्स क्यूब गैलरी, 10-सर्विस यूनिवर्स, आई-ट्रैकिंग FAQ और 3D फ़ुटर मैस्कॉट के साथ।",
+        description:
+          "Make My Vid एक क्रिएटिव वीडियो प्रोडक्शन और एडिटिंग स्टूडियो की वेबसाइट है। इसमें ब्लैक और वॉर्म स्टोन थीम, नियॉन लाइम हाइलाइट्स, ड्रैग करके घुमाने वाला 3D Sony कैमरा, 3D रूबिक्स क्यूब, 10 सेवाओं की सूची, क्लाइंट रिव्यूज़, आई-ट्रैकिंग FAQ और एनिमेटेड 3D डॉग मैस्कॉट शामिल है।",
+        features: [
+          {
+            title: "इंटरैक्टिव 3D Sony α7 III कैमरा",
+            detail:
+              "हीरो सेक्शन में WebGL 3D कैमरा जिसे यूज़र घुमा सकते हैं, स्क्रीन पर लाइव टेक्स्ट के साथ।",
+          },
+          {
+            title: "3D रूबिक्स क्यूब और प्रोजेक्ट आर्काइव",
+            detail:
+              "फोटो टाइल्स वाला 3D क्यूब और वीडियो शोकेस कार्ड्स वाला /projects पेज।",
+          },
+          {
+            title: "10-सर्विस क्रिएटिव यूनिवर्स",
+            detail:
+              "Corporate AV, रिमोट एडिटिंग, लाइव टेलीकास्ट, ब्रांड कैंपेन और डायरेक्शन का इंटरैक्टिव चयन।",
+          },
+          {
+            title: "सेक्टर्स डेक और टेस्टिमोनियल्स",
+            detail:
+              "कॉर्पोरेट, हेल्थकेयर, D2C और CSR प्रोजेक्ट्स के साथ क्लाइंट रिव्यू स्लाइडर।",
+          },
+          {
+            title: "आई-ट्रैकिंग FAQ पैनल",
+            detail:
+              "पीले जियोमेट्रिक आंख ग्राफ़िक के साथ खुलने वाला यूनिक FAQ अकॉर्डियन।",
+          },
+          {
+            title: "एनिमेटेड 3D डॉग फ़ुटर",
+            detail:
+              "मिनिमल स्टोन फ़्लोर पर खड़ा रियल-टाइम 3D गोल्डन रिट्रीवर मैस्कॉट।",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "3D कैमरा",
+            title: "इंटरैक्टिव 3D Sony α7 III हीरो",
+            caption:
+              "ड्रैग करके घुमाने वाला 3D कैमरा और LCD स्क्रीन पर लाइव टेक्स्ट।",
+          },
+          cube: {
+            label: "3D क्यूब",
+            title: "3D रूबिक्स क्यूब गैलरी",
+            caption:
+              "फोटो टाइल्स वाला 3D क्यूब और नंबर वाले मुख्य वीडियो केस स्टडीज़।",
+          },
+          services: {
+            label: "सेवाएं",
+            title: "क्रिएटिव यूनिवर्स सर्विस स्विचर",
+            caption:
+              "10 वीडियो प्रोडक्शन और एडिटिंग सेवाओं की इंटरैक्टिव सूची।",
+          },
+          faq: {
+            label: "FAQ",
+            title: "आई-ट्रैकिंग FAQ पैनल",
+            caption:
+              "आंख ग्राफ़िक और डार्क अकॉर्डियन के साथ सवाल-जवाब सेक्शन।",
+          },
+          footer: {
+            label: "3D फ़ुटर",
+            title: "एनिमेटेड 3D मैस्कॉट फ़ुटर",
+            caption:
+              "स्टूडियो फ़्लोर पर खड़ा 3D गोल्डन रिट्रीवर और साफ नेविगेशन लिंक्स।",
           },
         },
       },
@@ -1708,6 +1996,150 @@ export const translations: Record<Language, TranslationDict> = {
             title: "अकाउंट आणि प्रोफाइल हब",
             caption:
               "Sign In / Create Account, Orders, Wishlist, Alerts आणि प्रोफाइल सेटिंग्स.",
+          },
+        },
+      },
+      "sarvadnya-generator": {
+        category: "व्यवसाय वेबसाइट",
+        projectType: "इंडस्ट्रियल रेंटल वेबसाइट",
+        shortDescription:
+          "5–250 kVA सायलेंट जनरेटर रेंटल बिझनेस वेबसाइट — 4-सीन हीरो स्टोरी, भाषा निवड, फ्लीट कॅटलॉग फिल्टर, कोट कार्ट, WhatsApp संपर्क आणि मोबाइल रिस्पॉन्सिव्ह डिझाइनसह.",
+        description:
+          "Sarvadnya Generator नाशिक आणि महाराष्ट्रातील सायलेंट डीझेल जनरेटर रेंटल सेवेसाठी बनवलेली वेबसाइट आहे. यात लग्न, उत्सव, हॉस्पिटल आणि इंडस्ट्रियल साइट्ससाठी पॉवर सोल्यूशन्स, फिल्टर कॅटलॉग, तुलना तक्ता, FAQ आणि अ‍ॅनिमेटेड ट्रक फूटर आहे.",
+        features: [
+          {
+            title: "4-सीन हीरो स्टोरी आणि फ्लोटिंग नेव्हबार",
+            detail:
+              "कथा-शैली हीरो बॅनर, भाषा निवड, कोट कार्ट आणि थेट कॉल/WhatsApp बटणे.",
+          },
+          {
+            title: "पॉवर सोल्यूशन्स आणि ट्रस्ट कार्ड्स",
+            detail:
+              "लग्न, इव्हेंट्स आणि इंडस्ट्रीसाठी स्क्रॉल सॉल्यूशन कार्ड्स आणि डार्क अकॉर्डियन.",
+          },
+          {
+            title: "फिल्टर जनरेटर कॅटलॉग",
+            detail:
+              "5–250 kVA क्षमता फिल्टर, Add to Quote आणि तुलना तक्त्यासह /generators पेज.",
+          },
+          {
+            title: "3-पायरी प्रक्रिया आणि FAQ",
+            detail:
+              "गरजेपासून कोटेशनपर्यंतची सोपी प्रक्रिया आणि 4 प्रश्नांचे अकॉर्डियन.",
+          },
+          {
+            title: "रिजनल कव्हरेज आणि सर्व्हिस एरिया",
+            detail:
+              "नाशिक/MIDC, उत्तर महाराष्ट्र आणि राज्यभरातील कव्हरेज विभाग.",
+          },
+          {
+            title: "अ‍ॅनिमेटेड ट्रक फूटर",
+            detail:
+              "लिंक्स, न्यूजलेटर आणि चालणारा सायलेंट जनरेटर ट्रक अ‍ॅनिमेशन.",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "हीरो",
+            title: "पॉवर रीस्टोरेशन हीरो",
+            caption:
+              "लग्नाच्या ठिकाणी नारंगी सायलेंट जनरेटर ट्रक, फ्लोटिंग नेव्हबार आणि कॉल/WhatsApp बटण.",
+          },
+          fleet: {
+            label: "फ्लीट",
+            title: "इंडस्ट्रियल जनरेटर फ्लीट पेज",
+            caption:
+              "5–250 kVA फिल्टर, कोट कार्ड्स आणि तुलना तक्त्यासह खास पेज.",
+          },
+          solutions: {
+            label: "सोल्यूशन्स",
+            title: "इव्हेंट आणि इंडस्ट्रियल सोल्यूशन्स",
+            caption:
+              "लग्न, उत्सव आणि इंडस्ट्रीसाठी योग्य पॉवर साइजिंग कार्ड्स.",
+          },
+          mobile: {
+            label: "मोबाइल",
+            title: "मोबाइल रिस्पॉन्सिव्ह व्ह्यू",
+            caption:
+              "फोनवर स्वच्छ हेडर, Book Now / Call Now आणि WhatsApp बटण.",
+          },
+          footer: {
+            label: "फूटर",
+            title: "लाइट्स आणि अ‍ॅनिमेटेड ट्रक फूटर",
+            caption:
+              "नाशिक संपर्क माहिती, न्यूजलेटर आणि चालणारा डिलिव्हरी ट्रक.",
+          },
+        },
+      },
+      "make-my-vid": {
+        category: "क्रिएटिव्ह एजन्सी वेबसाइट",
+        projectType: "इंटरअ‍ॅक्टिव्ह 3D पोर्टफोलियो",
+        shortDescription:
+          "एक आकर्षक 3D व्हिडिओ प्रोडक्शन स्टुडिओ वेबसाइट — फिरणारा 3D Sony α7 III कॅमेरा, 3D रुबिक्स क्यूब गॅलरी, 10-सेवा युनिव्हर्स, आय-ट्रॅकिंग FAQ आणि 3D फूटर मॅस्कॉटसह.",
+        description:
+          "Make My Vid ही क्रिएटिव्ह व्हिडिओ प्रोडक्शन आणि एडिटिंग स्टुडिओची वेबसाइट आहे. यात ब्लॅक आणि स्टोन थीम, निऑन लाइम हायलाइट्स, 3D Sony कॅमेरा, 3D रुबिक्स क्यूब, 10 सेवांची यादी, क्लायंट रिव्ह्यूज, आय-ट्रॅकिंग FAQ आणि अ‍ॅनिमेटेड 3D डॉग मॅस्कॉट आहे.",
+        features: [
+          {
+            title: "इंटरअ‍ॅक्टिव्ह 3D Sony α7 III कॅमेरा",
+            detail:
+              "हीरोमध्ये WebGL 3D कॅमेरा जो युझर्स फिरवू शकतात, स्क्रीनवर लाइव्ह टेक्स्टसह.",
+          },
+          {
+            title: "3D रुबिक्स क्यूब आणि प्रोजेक्ट संग्रह",
+            detail:
+              "फोटो टाइल्सचा 3D क्यूब आणि व्हिडिओ शोकेस कार्ड्ससह /projects पेज.",
+          },
+          {
+            title: "10-सेवा क्रिएटिव्ह युनिव्हर्स",
+            detail:
+              "Corporate AV, रिमोट एडिटिंग, लाइव्ह टेलिकास्ट, ब्रँड कॅम्पेन आणि डायरेक्शन निवड.",
+          },
+          {
+            title: "सेक्टर्स डेक आणि रिव्ह्यूज",
+            detail:
+              "कॉर्पोरेट, हेल्थकेअर, D2C आणि CSR प्रोजेक्ट्ससह क्लायंट रिव्ह्यू स्लाइडर.",
+          },
+          {
+            title: "आय-ट्रॅकिंग FAQ पॅनेल",
+            detail:
+              "पिवळ्या डोळ्याच्या ग्राफिकसह उघडणारे युनिक FAQ अकॉर्डियन.",
+          },
+          {
+            title: "अ‍ॅनिमेटेड 3D डॉग फूटर",
+            detail:
+              "स्वच्छ स्टोन फ्लोरवर उभा असलेला रिअल-टाइम 3D गोल्डन रिट्रीव्हर मॅस्कॉट.",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "3D कॅमेरा",
+            title: "इंटरअ‍ॅक्टिव्ह 3D Sony α7 III हीरो",
+            caption:
+              "ड्रॅग करून फिरवणारा 3D कॅमेरा आणि LCD स्क्रीनवर लाइव्ह टेक्स्ट.",
+          },
+          cube: {
+            label: "3D क्यूब",
+            title: "3D रुबिक्स क्यूब गॅलरी",
+            caption:
+              "फोटो टाइल्सचा 3D क्यूब आणि मुख्य व्हिडिओ केस स्टडीज.",
+          },
+          services: {
+            label: "सेवा",
+            title: "क्रिएटिव्ह युनिव्हर्स सर्व्हिस स्विचर",
+            caption:
+              "10 व्हिडिओ प्रोडक्शन आणि एडिटिंग सेवांची इंटरअ‍ॅक्टिव्ह यादी.",
+          },
+          faq: {
+            label: "FAQ",
+            title: "आय-ट्रॅकिंग FAQ पॅनेल",
+            caption:
+              "डोळ्याचे ग्राफिक आणि डार्क अकॉर्डियनसह प्रश्नोत्तर विभाग.",
+          },
+          footer: {
+            label: "3D फूटर",
+            title: "अ‍ॅनिमेटेड 3D मॅस्कॉट फूटर",
+            caption:
+              "स्टुडिओ फ्लोरवर उभा 3D गोल्डन रिट्रीव्हर आणि स्वच्छ नेव्हिगेशन.",
           },
         },
       },

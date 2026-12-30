@@ -32,6 +32,9 @@ export async function generateMetadata({
   const ogImageMap: Record<string, string> = {
     "driphunter-web": "https://muskangond.vercel.app/og-driphunter-web.jpg",
     "driphunter-app": "https://muskangond.vercel.app/og-driphunter-app.jpg",
+    "sarvadnya-generator":
+      "https://muskangond.vercel.app/og-sarvadnya-generator.jpg",
+    "make-my-vid": "https://muskangond.vercel.app/og-make-my-vid.jpg",
     "southern-serenade":
       "https://muskangond.vercel.app/og-southern-serenade.jpg",
     "forever-together": "https://muskangond.vercel.app/og-forever-together.jpg",
