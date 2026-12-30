@@ -191,6 +191,312 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "driphunter-web",
+    name: "DripHunter",
+    category: "E-commerce Website",
+    projectType: "Responsive Web Storefront",
+    shortDescription:
+      "A modern streetwear e-commerce storefront featuring a bold 3D hero carousel, deals countdown, catalog filters, product detail pages, wishlist, bag, and full mobile responsiveness.",
+    description:
+      "DripHunter is a curated streetwear e-commerce frontend designed to showcase sneakers, apparel, and accessories in a high-contrast editorial layout. It includes a multi-slide promotional hero, rotating search bar, category marquee, daily deals countdown, brand spotlights, filterable catalog, detailed product pages, and a responsive mobile shopping experience.",
+    technologies: ["Next.js", "Responsive Design", "E-commerce UI"],
+    liveUrl: "https://driphunter-frontend.vercel.app/",
+    liveDisplayUrl: "driphunter-frontend.vercel.app",
+    featuredImage: {
+      id: "hero",
+      label: "Hero",
+      title: "Drip Vault Sale Hero & Header",
+      caption:
+        "High-contrast editorial storefront header with search bar, wishlist, bag counter, category nav, and 3-slide promotional hero banner.",
+      src: "/images/driphunter-web/hero.jpg",
+      alt: "DripHunter e-commerce website hero banner showing the Drip Vault Sale 3D streetwear showcase and top navigation bar",
+      width: 1440,
+      height: 900,
+    },
+    supportingImages: [
+      {
+        id: "deals",
+        label: "Deals",
+        title: "New Arrivals & Deals of the Day",
+        caption:
+          "Horizontal product carousel with size & color selectors paired with a live countdown deals section and promo offers.",
+        src: "/images/driphunter-web/deals.jpg",
+        alt: "DripHunter deals of the day section showing countdown timer and three editorial discount offer cards",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "product",
+        label: "Product",
+        title: "Product Detail & Checkout Controls",
+        caption:
+          "Multi-thumbnail product gallery with color swatches, stock-aware size picker, quantity stepper, Add to Bag, and Express Checkout actions.",
+        src: "/images/driphunter-web/product.jpg",
+        alt: "DripHunter product detail page showing thumbnails, color swatches, size selector, pricing, and purchase controls",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "mobile",
+        label: "Mobile",
+        title: "Mobile Responsive Storefront",
+        caption:
+          "Clean phone layout with hamburger menu, bag badge, location picker, search bar, and persistent bottom navigation bar.",
+        src: "/images/driphunter-web/mobile.jpg",
+        alt: "DripHunter e-commerce website framed in a mobile phone showing responsive layout and bottom navigation bar",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "footer",
+        label: "Footer",
+        title: "Newsletter & Animated Truck Footer",
+        caption:
+          "Structured 4-column footer with newsletter signup, payment icons, and an express delivery truck driving across the brand wordmark.",
+        src: "/images/driphunter-web/footer.jpg",
+        alt: "DripHunter footer with newsletter input, four link columns, payment badges, and animated delivery truck",
+        width: 1440,
+        height: 900,
+      },
+    ],
+    features: [
+      {
+        title: "Editorial Storefront & Hero Carousel",
+        detail:
+          "Full-width 3-slide promotional hero banner paired with a structured top bar featuring location selector, wishlist, notifications, and live bag summary.",
+      },
+      {
+        title: "Smart Search & Category Navigation",
+        detail:
+          "Animated placeholder search bar with voice/image search icons plus category dropdowns and an infinite horizontal category marquee.",
+      },
+      {
+        title: "Deals Countdown & Merchandising Sections",
+        detail:
+          "Live countdown timer for Deals of the Day, featured label spotlights, runway pre-order events, and curated shop-the-look sections.",
+      },
+      {
+        title: "Filterable Catalog & Sorting",
+        detail:
+          "Dedicated /shop catalog with category pills, collapsible sidebar filters (stock toggle, brands, price range, sizes, colors), sorting, and pagination.",
+      },
+      {
+        title: "Detailed Product Pages",
+        detail:
+          "Multi-image product gallery, color swatches, out-of-stock size badges, quantity selector, size guide link, Add to Bag, and Express Checkout CTA.",
+      },
+      {
+        title: "Mobile Responsive Experience",
+        detail:
+          "Adapts seamlessly to phone screens with compact header controls, swipeable sections, and a thumb-friendly bottom navigation bar.",
+      },
+    ],
+  },
+  {
+    slug: "driphunter-app",
+    name: "DripHunter App",
+    category: "E-commerce Mobile App",
+    projectType: "Mobile-First Web App",
+    shortDescription:
+      "A mobile-first streetwear shopping app UI with splash & onboarding screens, curated category directory, trending search, swipeable product pages, cart, and account hub.",
+    description:
+      "DripHunter App is a luxury mobile-first e-commerce web application crafted for thumb-friendly shopping on phones. It brings together onboarding, a 5-tab bottom navigation shell, editorial category directory, trending search chips, swipeable product galleries with sticky purchase bars, and a complete account & settings hub.",
+    technologies: ["Next.js", "Mobile-First UI", "Responsive Design"],
+    liveUrl: "https://driphunter-app.vercel.app/mobile",
+    liveDisplayUrl: "driphunter-app.vercel.app/mobile",
+    featuredImage: {
+      id: "showcase",
+      label: "Overview",
+      title: "Mobile App Screen Showcase",
+      caption:
+        "Three core screens framed side-by-side: Onboarding, Editorial Category Directory, and Swipeable Product Detail with sticky checkout bar.",
+      src: "/images/driphunter-app/showcase.jpg",
+      alt: "Three DripHunter mobile app screens framed in phone mockups showing Onboarding, Categories Directory, and Product Detail",
+      width: 1440,
+      height: 900,
+    },
+    supportingImages: [
+      {
+        id: "onboarding",
+        label: "Onboarding",
+        title: "Editorial Welcome & Onboarding",
+        caption:
+          "Full-bleed dark streetwear visual introducing the app with clear typography, Get Started CTA, and quick Skip option.",
+        src: "/images/driphunter-app/onboarding.jpg",
+        alt: "DripHunter mobile app onboarding screen showing Your Style Your Drop headline and Get Started button",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "categories",
+        label: "Categories",
+        title: "Glassmorphic Category Directory",
+        caption:
+          "Numbered editorial cards for Sneakers, Apparel, and Accessories with quick brand filter chips and persistent 5-tab bottom navigation.",
+        src: "/images/driphunter-app/categories.jpg",
+        alt: "DripHunter mobile app categories screen displaying Sneakers, Apparel, and Accessories cards with brand filter chips",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "product",
+        label: "Product",
+        title: "Swipeable Product Detail & Sticky Bar",
+        caption:
+          "Multi-photo gallery with wishlist/share buttons, ratings, discount badge, and a fixed bottom bar with qty stepper, Add to Cart, and Buy Now.",
+        src: "/images/driphunter-app/product.jpg",
+        alt: "DripHunter mobile app product detail screen with swipeable image gallery, pricing, and sticky Add to Cart and Buy Now bar",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "account",
+        label: "Account",
+        title: "Account, Orders & Profile Hub",
+        caption:
+          "Guest-friendly account screen with Sign In / Create Account prompts, quick Orders/Wishlist/Alerts icons, and clean settings list.",
+        src: "/images/driphunter-app/account.jpg",
+        alt: "DripHunter mobile app account screen showing sign in options, quick order and wishlist icons, and profile settings",
+        width: 1440,
+        height: 900,
+      },
+    ],
+    features: [
+      {
+        title: "Splash & Onboarding Flow",
+        detail:
+          "Smooth app-like entry flow featuring full-bleed editorial imagery, 'Your Style. Your Drop.' intro, Get Started CTA, and instant Skip access.",
+      },
+      {
+        title: "5-Tab Bottom App Navigation",
+        detail:
+          "Persistent mobile navigation bar linking Home, Categories, Search, Cart, and Account for fast one-handed browsing.",
+      },
+      {
+        title: "Editorial Category Directory",
+        detail:
+          "Numbered luxury cards for Sneakers, Apparel, and Accessories with glassmorphic brand chips (Air Jordan, Nike, Adidas, Yeezy, Samba).",
+      },
+      {
+        title: "Search & Trending Discovery",
+        detail:
+          "Dedicated search screen with voice/camera icons and one-tap trending streetwear keyword chips for faster browsing.",
+      },
+      {
+        title: "App-Style Product Detail View",
+        detail:
+          "Swipeable photo carousel, wishlist/share controls, rating & discount badges, and a sticky bottom bar with Add to Cart and Buy Now.",
+      },
+      {
+        title: "Account & Settings Hub",
+        detail:
+          "Clean guest-friendly account layout with Orders, Wishlist, Alerts badge, Address shortcuts, reviews banner, and profile settings rows.",
+      },
+    ],
+  },
+  {
+    slug: "southern-serenade",
+    name: "Southern Serenade",
+    category: "Wedding & Event Invitation",
+    projectType: "Mobile-First Digital Invitation",
+    shortDescription:
+      "A luxury South Indian digital wedding & event invitation with a wax-seal envelope opener, peacock video hero, floral timeline, venue QR directions, swan-door RSVP, and live countdown.",
+    description:
+      "Southern Serenade is a mobile-first digital invitation crafted in deep burgundy, ivory parchment, and antique gold. Guests open an embroidered wax-seal envelope to reveal a full-bleed peacock video hero with floating rose petals, polaroid couple story, floral venue card with a scannable QR code & Google Maps directions, vine timeline, live countdown, and interactive RSVP.",
+    technologies: ["Next.js", "Mobile-First UI", "Interactive Animations"],
+    liveUrl: "https://engagement-navy-six.vercel.app/",
+    liveDisplayUrl: "engagement-navy-six.vercel.app",
+    featuredImage: {
+      id: "showcase",
+      label: "Overview",
+      title: "Digital Invitation Showcase",
+      caption:
+        "Three signature views framed side-by-side: wax-seal envelope gate, peacock video hero, and venue card with scannable QR code.",
+      src: "/images/southern-serenade/showcase.jpg",
+      alt: "Three Southern Serenade digital invitation screens showing the wax-seal envelope, peacock hero, and venue QR card",
+      width: 1440,
+      height: 900,
+    },
+    supportingImages: [
+      {
+        id: "envelope",
+        label: "Envelope",
+        title: "Wax-Seal Opening Gate",
+        caption:
+          "Scalloped gold-embroidered envelope flap with crimson lotus wax seal, pearl tassels, and Tap to Open control that starts music.",
+        src: "/images/southern-serenade/envelope.jpg",
+        alt: "Southern Serenade wax-seal envelope opening screen with Tap to Open button",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "venue",
+        label: "Venue",
+        title: "Lotus Arch & Scannable QR Card",
+        caption:
+          "Carved sandstone arch with peacock illustration, live burgundy-on-ivory QR code, and direct Google Maps directions button.",
+        src: "/images/southern-serenade/venue.jpg",
+        alt: "Southern Serenade venue card displaying lotus arch, peacock illustration, QR code, and Get Directions button",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "schedule",
+        label: "Schedule",
+        title: "Floral Vine Event Timeline",
+        caption:
+          "Winding botanical vine guiding guests through Haldi Ceremony, Wedding Ceremony, and Grand Reception timings.",
+        src: "/images/southern-serenade/schedule.jpg",
+        alt: "Southern Serenade wedding schedule with winding floral vine timeline",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "rsvp",
+        label: "RSVP",
+        title: "Interactive RSVP & Swan Doors",
+        caption:
+          "Animated swan gatefold reveal with attendance toggle, guest count stepper, event checkboxes, and couple wishes box.",
+        src: "/images/southern-serenade/rsvp.jpg",
+        alt: "Southern Serenade RSVP form with attendance toggle, guest stepper, and event selection checkboxes",
+        width: 1440,
+        height: 900,
+      },
+    ],
+    features: [
+      {
+        title: "Wax-Seal Envelope Gate & Music Toggle",
+        detail:
+          "Interactive scalloped gold-embroidered envelope opening screen that unveils the invitation and activates the floating music button.",
+      },
+      {
+        title: "Peacock Video Hero & Rose Petals",
+        detail:
+          "Full-bleed looping peacock video backdrop with floating crimson petals, classical serif typography, date medallion, and smooth scroll trigger.",
+      },
+      {
+        title: "Moments Collage & Auspicious Invite",
+        detail:
+          "Tilted polaroid story cards with gold tape accents followed by a floral silk-curtain invitation and brass kalash artwork.",
+      },
+      {
+        title: "Venue Card with Scannable QR & Maps",
+        detail:
+          "Dynamic burgundy-on-ivory QR code for instant scanning paired with a one-tap Google Maps directions link.",
+      },
+      {
+        title: "Floral Vine Schedule & Live Countdown",
+        detail:
+          "Alternating botanical timeline for Haldi, Wedding, and Reception paired with a live second-by-second countdown timer.",
+      },
+      {
+        title: "Swan-Door Interactive RSVP",
+        detail:
+          "Animated gatefold door reveal (with replay button), attendance toggle, guest stepper, event checkboxes, and message box.",
+      },
+    ],
+  },
+  {
     slug: "forever-together",
     name: "Forever Together",
     category: "Wedding & Event Website",

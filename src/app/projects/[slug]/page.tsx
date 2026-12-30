@@ -29,10 +29,16 @@ export async function generateMetadata({
   const title = `${project.name} — ${siteConfig.creatorName}`;
   const description = project.shortDescription;
   const url = `https://muskangond.vercel.app/projects/${project.slug}`;
+  const ogImageMap: Record<string, string> = {
+    "driphunter-web": "https://muskangond.vercel.app/og-driphunter-web.jpg",
+    "driphunter-app": "https://muskangond.vercel.app/og-driphunter-app.jpg",
+    "southern-serenade":
+      "https://muskangond.vercel.app/og-southern-serenade.jpg",
+    "forever-together": "https://muskangond.vercel.app/og-forever-together.jpg",
+  };
   const ogImageUrl =
-    project.slug === "forever-together"
-      ? "https://muskangond.vercel.app/og-forever-together.jpg"
-      : `https://muskangond.vercel.app${project.featuredImage.src}`;
+    ogImageMap[project.slug] ??
+    `https://muskangond.vercel.app${project.featuredImage.src}`;
   const ogImageType = ogImageUrl.endsWith(".jpg") ? "image/jpeg" : "image/png";
 
   return {

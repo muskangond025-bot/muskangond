@@ -331,6 +331,222 @@ export const translations: Record<Language, TranslationDict> = {
       },
     },
     projects: {
+      "driphunter-web": {
+        category: "E-commerce Website",
+        projectType: "Responsive Web Storefront",
+        shortDescription:
+          "A modern streetwear e-commerce storefront featuring a bold 3D hero carousel, deals countdown, catalog filters, product detail pages, wishlist, bag, and full mobile responsiveness.",
+        description:
+          "DripHunter is a curated streetwear e-commerce frontend designed to showcase sneakers, apparel, and accessories in a high-contrast editorial layout. It includes a multi-slide promotional hero, rotating search bar, category marquee, daily deals countdown, brand spotlights, filterable catalog, detailed product pages, and a responsive mobile shopping experience.",
+        features: [
+          {
+            title: "Editorial Storefront & Hero Carousel",
+            detail:
+              "Full-width 3-slide promotional hero banner paired with a structured top bar featuring location selector, wishlist, notifications, and live bag summary.",
+          },
+          {
+            title: "Smart Search & Category Navigation",
+            detail:
+              "Animated placeholder search bar with voice/image search icons plus category dropdowns and an infinite horizontal category marquee.",
+          },
+          {
+            title: "Deals Countdown & Merchandising Sections",
+            detail:
+              "Live countdown timer for Deals of the Day, featured label spotlights, runway pre-order events, and curated shop-the-look sections.",
+          },
+          {
+            title: "Filterable Catalog & Sorting",
+            detail:
+              "Dedicated /shop catalog with category pills, collapsible sidebar filters (stock toggle, brands, price range, sizes, colors), sorting, and pagination.",
+          },
+          {
+            title: "Detailed Product Pages",
+            detail:
+              "Multi-image product gallery, color swatches, out-of-stock size badges, quantity selector, size guide link, Add to Bag, and Express Checkout CTA.",
+          },
+          {
+            title: "Mobile Responsive Experience",
+            detail:
+              "Adapts seamlessly to phone screens with compact header controls, swipeable sections, and a thumb-friendly bottom navigation bar.",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "Hero",
+            title: "Drip Vault Sale Hero & Header",
+            caption:
+              "High-contrast editorial storefront header with search bar, wishlist, bag counter, category nav, and 3-slide promotional hero banner.",
+          },
+          deals: {
+            label: "Deals",
+            title: "New Arrivals & Deals of the Day",
+            caption:
+              "Horizontal product carousel with size & color selectors paired with a live countdown deals section and promo offers.",
+          },
+          product: {
+            label: "Product",
+            title: "Product Detail & Checkout Controls",
+            caption:
+              "Multi-thumbnail product gallery with color swatches, stock-aware size picker, quantity stepper, Add to Bag, and Express Checkout actions.",
+          },
+          mobile: {
+            label: "Mobile",
+            title: "Mobile Responsive Storefront",
+            caption:
+              "Clean phone layout with hamburger menu, bag badge, location picker, search bar, and persistent bottom navigation bar.",
+          },
+          footer: {
+            label: "Footer",
+            title: "Newsletter & Animated Truck Footer",
+            caption:
+              "Structured 4-column footer with newsletter signup, payment icons, and an express delivery truck driving across the brand wordmark.",
+          },
+        },
+      },
+      "driphunter-app": {
+        category: "E-commerce Mobile App",
+        projectType: "Mobile-First Web App",
+        shortDescription:
+          "A mobile-first streetwear shopping app UI with splash & onboarding screens, curated category directory, trending search, swipeable product pages, cart, and account hub.",
+        description:
+          "DripHunter App is a luxury mobile-first e-commerce web application crafted for thumb-friendly shopping on phones. It brings together onboarding, a 5-tab bottom navigation shell, editorial category directory, trending search chips, swipeable product galleries with sticky purchase bars, and a complete account & settings hub.",
+        features: [
+          {
+            title: "Splash & Onboarding Flow",
+            detail:
+              "Smooth app-like entry flow featuring full-bleed editorial imagery, 'Your Style. Your Drop.' intro, Get Started CTA, and instant Skip access.",
+          },
+          {
+            title: "5-Tab Bottom App Navigation",
+            detail:
+              "Persistent mobile navigation bar linking Home, Categories, Search, Cart, and Account for fast one-handed browsing.",
+          },
+          {
+            title: "Editorial Category Directory",
+            detail:
+              "Numbered luxury cards for Sneakers, Apparel, and Accessories with glassmorphic brand chips (Air Jordan, Nike, Adidas, Yeezy, Samba).",
+          },
+          {
+            title: "Search & Trending Discovery",
+            detail:
+              "Dedicated search screen with voice/camera icons and one-tap trending streetwear keyword chips for faster browsing.",
+          },
+          {
+            title: "App-Style Product Detail View",
+            detail:
+              "Swipeable photo carousel, wishlist/share controls, rating & discount badges, and a sticky bottom bar with Add to Cart and Buy Now.",
+          },
+          {
+            title: "Account & Settings Hub",
+            detail:
+              "Clean guest-friendly account layout with Orders, Wishlist, Alerts badge, Address shortcuts, reviews banner, and profile settings rows.",
+          },
+        ],
+        screenshots: {
+          showcase: {
+            label: "Overview",
+            title: "Mobile App Screen Showcase",
+            caption:
+              "Three core screens framed side-by-side: Onboarding, Editorial Category Directory, and Swipeable Product Detail with sticky checkout bar.",
+          },
+          onboarding: {
+            label: "Onboarding",
+            title: "Editorial Welcome & Onboarding",
+            caption:
+              "Full-bleed dark streetwear visual introducing the app with clear typography, Get Started CTA, and quick Skip option.",
+          },
+          categories: {
+            label: "Categories",
+            title: "Glassmorphic Category Directory",
+            caption:
+              "Numbered editorial cards for Sneakers, Apparel, and Accessories with quick brand filter chips and persistent 5-tab bottom navigation.",
+          },
+          product: {
+            label: "Product",
+            title: "Swipeable Product Detail & Sticky Bar",
+            caption:
+              "Multi-photo gallery with wishlist/share buttons, ratings, discount badge, and a fixed bottom bar with qty stepper, Add to Cart, and Buy Now.",
+          },
+          account: {
+            label: "Account",
+            title: "Account, Orders & Profile Hub",
+            caption:
+              "Guest-friendly account screen with Sign In / Create Account prompts, quick Orders/Wishlist/Alerts icons, and clean settings list.",
+          },
+        },
+      },
+      "southern-serenade": {
+        category: "Wedding & Event Invitation",
+        projectType: "Mobile-First Digital Invitation",
+        shortDescription:
+          "A luxury South Indian digital wedding & event invitation with a wax-seal envelope opener, peacock video hero, floral timeline, venue QR directions, swan-door RSVP, and live countdown.",
+        description:
+          "Southern Serenade is a mobile-first digital invitation crafted in deep burgundy, ivory parchment, and antique gold. Guests open an embroidered wax-seal envelope to reveal a full-bleed peacock video hero with floating rose petals, polaroid couple story, floral venue card with a scannable QR code & Google Maps directions, vine timeline, live countdown, and interactive RSVP.",
+        features: [
+          {
+            title: "Wax-Seal Envelope Gate & Music Toggle",
+            detail:
+              "Interactive scalloped gold-embroidered envelope opening screen that unveils the invitation and activates the floating music button.",
+          },
+          {
+            title: "Peacock Video Hero & Rose Petals",
+            detail:
+              "Full-bleed looping peacock video backdrop with floating crimson petals, classical serif typography, date medallion, and smooth scroll trigger.",
+          },
+          {
+            title: "Moments Collage & Auspicious Invite",
+            detail:
+              "Tilted polaroid story cards with gold tape accents followed by a floral silk-curtain invitation and brass kalash artwork.",
+          },
+          {
+            title: "Venue Card with Scannable QR & Maps",
+            detail:
+              "Dynamic burgundy-on-ivory QR code for instant scanning paired with a one-tap Google Maps directions link.",
+          },
+          {
+            title: "Floral Vine Schedule & Live Countdown",
+            detail:
+              "Alternating botanical timeline for Haldi, Wedding, and Reception paired with a live second-by-second countdown timer.",
+          },
+          {
+            title: "Swan-Door Interactive RSVP",
+            detail:
+              "Animated gatefold door reveal (with replay button), attendance toggle, guest stepper, event checkboxes, and message box.",
+          },
+        ],
+        screenshots: {
+          showcase: {
+            label: "Overview",
+            title: "Digital Invitation Showcase",
+            caption:
+              "Three signature views framed side-by-side: wax-seal envelope gate, peacock video hero, and venue card with scannable QR code.",
+          },
+          envelope: {
+            label: "Envelope",
+            title: "Wax-Seal Opening Gate",
+            caption:
+              "Scalloped gold-embroidered envelope flap with crimson lotus wax seal, pearl tassels, and Tap to Open control that starts music.",
+          },
+          venue: {
+            label: "Venue",
+            title: "Lotus Arch & Scannable QR Card",
+            caption:
+              "Carved sandstone arch with peacock illustration, live burgundy-on-ivory QR code, and direct Google Maps directions button.",
+          },
+          schedule: {
+            label: "Schedule",
+            title: "Floral Vine Event Timeline",
+            caption:
+              "Winding botanical vine guiding guests through Haldi Ceremony, Wedding Ceremony, and Grand Reception timings.",
+          },
+          rsvp: {
+            label: "RSVP",
+            title: "Interactive RSVP & Swan Doors",
+            caption:
+              "Animated swan gatefold reveal with attendance toggle, guest count stepper, event checkboxes, and couple wishes box.",
+          },
+        },
+      },
       "forever-together": {
         category: "Wedding & Event Website",
         projectType: "Personal Portfolio Project",
@@ -730,6 +946,222 @@ export const translations: Record<Language, TranslationDict> = {
       },
     },
     projects: {
+      "driphunter-web": {
+        category: "ई-कॉमर्स वेबसाइट",
+        projectType: "रिस्पॉन्सिव वेब स्टोरफ्रंट",
+        shortDescription:
+          "एक मॉडर्न स्ट्रीटवियर ई-कॉमर्स वेबसाइट — 3D हीरो बैनर, डेली डील्स काउंटडाउन, कैटलॉग फ़िल्टर, प्रोडक्ट पेज, विशलिस्ट, बैग और फुल मोबाइल रिस्पॉन्सिव डिज़ाइन के साथ।",
+        description:
+          "DripHunter एक प्रीमियम स्ट्रीटवियर ई-कॉमर्स फ्रंटएंड वेबसाइट है। इसमें मल्टी-स्लाइड हीरो बैनर, सर्च बार, कैटेगरी मार्की, डेली डील्स काउंटडाउन, ब्रांड स्पॉटलाइट, फ़िल्टर वाला कैटलॉग, प्रोडक्ट डिटेल पेज और स्मूथ मोबाइल शॉपिंग अनुभव दिया गया है।",
+        features: [
+          {
+            title: "मॉडर्न स्टोरफ्रंट और हीरो बैनर",
+            detail:
+              "3-स्लाइड वाला शानदार हीरो बैनर, लोकेशन सेलेक्टर, विशलिस्ट, नोटिफिकेशन और लाइव बैग काउंटर के साथ।",
+          },
+          {
+            title: "स्मार्ट सर्च और कैटेगरी नेविगेशन",
+            detail:
+              "वॉइस/इमेज सर्च आइकन वाला सर्च बार, ड्रॉपडाउन मेन्यू और चलती हुई कैटेगरी पट्टी।",
+          },
+          {
+            title: "डेली डील्स और काउंटडाउन टाइमर",
+            detail:
+              "Deals of the Day लाइव काउंटडाउन, ब्रांड स्पॉटलाइट और क्यूरेटेड शॉप-द-लुक सेक्शन।",
+          },
+          {
+            title: "फ़िल्टर वाला कैटलॉग और सॉर्टिंग",
+            detail:
+              "ब्रांड, प्राइस रेंज, साइज़, कलर और स्टॉक फ़िल्टर वाला /shop कैटलॉग पेज।",
+          },
+          {
+            title: "डिटेल्ड प्रोडक्ट पेज",
+            detail:
+              "मल्टी-इमेज गैलरी, कलर स्विच, आउट-ऑफ-स्टॉक बैज, क्वांटिटी सेलेक्टर, Add to Bag और Express Checkout बटन।",
+          },
+          {
+            title: "फुल मोबाइल रिस्पॉन्सिव डिज़ाइन",
+            detail:
+              "मोबाइल पर कॉम्पैक्ट हेडर, आसान स्वाइप और नीचे 4-टैब नेविगेशन बार के साथ बढ़िया अनुभव।",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "हीरो",
+            title: "Drip Vault Sale हीरो और हेडर",
+            caption:
+              "सर्च बार, विशलिस्ट, बैग काउंटर और 3-स्लाइड हीरो बैनर के साथ शानदार होमपेज।",
+          },
+          deals: {
+            label: "डील्स",
+            title: "न्यू अराइवल्स और डेली डील्स",
+            caption:
+              "साइज़ व कलर ऑप्शन वाले प्रोडक्ट कार्ड्स और लाइव काउंटडाउन डील्स सेक्शन।",
+          },
+          product: {
+            label: "प्रोडक्ट",
+            title: "प्रोडक्ट डिटेल और चेकआउट",
+            caption:
+              "मल्टी-थंबनेल गैलरी, कलर स्विच, साइज़ पिकर, Add to Bag और Express Checkout बटन।",
+          },
+          mobile: {
+            label: "मोबाइल",
+            title: "मोबाइल रिस्पॉन्सिव व्यू",
+            caption:
+              "फ़ोन पर हैमबर्गर मेन्यू, बैग बैज, सर्च बार और नीचे नेविगेशन बार के साथ साफ लेआउट।",
+          },
+          footer: {
+            label: "फ़ुटर",
+            title: "न्यूज़लेटर और एनिमेटेड ट्रक फ़ुटर",
+            caption:
+              "4-कॉलम फ़ुटर, न्यूज़लेटर फॉर्म, पेमेंट आइकन और चलते हुए डिलीवरी ट्रक एनिमेशन के साथ।",
+          },
+        },
+      },
+      "driphunter-app": {
+        category: "ई-कॉमर्स मोबाइल ऐप",
+        projectType: "मोबाइल-फर्स्ट वेब ऐप",
+        shortDescription:
+          "एक मोबाइल-फर्स्ट स्ट्रीटवियर शॉपिंग ऐप UI — ऑनबोर्डिंग, कैटेगरी डायरेक्टरी, ट्रेंडिंग सर्च, स्वाइप प्रोडक्ट पेज, कार्ट और अकाउंट हब के साथ।",
+        description:
+          "DripHunter App एक लक्ज़री मोबाइल-फर्स्ट ई-कॉमर्स वेब ऐप है, जिसे फ़ोन पर एक हाथ से आसानी से शॉपिंग करने के लिए बनाया गया है। इसमें ऑनबोर्डिंग, 5-टैब बॉटम नेविगेशन, कैटेगरी कार्ड्स, ट्रेंडिंग सर्च, स्वाइप गैलरी और अकाउंट सेक्शन शामिल हैं।",
+        features: [
+          {
+            title: "स्प्लैश और ऑनबोर्डिंग फ्लो",
+            detail:
+              "फुल-स्क्रीन स्ट्रीटवियर विज़ुअल, 'Your Style. Your Drop.' वेलकम, Get Started और Skip ऑप्शन।",
+          },
+          {
+            title: "5-टैब बॉटम ऐप नेविगेशन",
+            detail:
+              "Home, Categories, Search, Cart और Account के बीच तुरंत जाने के लिए फिक्स नेविगेशन बार।",
+          },
+          {
+            title: "ग्लासमॉर्फिक कैटेगरी डायरेक्टरी",
+            detail:
+              "Sneakers, Apparel और Accessories के बड़े कार्ड्स और ब्रांड फ़िल्टर चिप्स।",
+          },
+          {
+            title: "सर्च और ट्रेंडिंग डिस्कवरी",
+            detail:
+              "वॉइस/कैमरा आइकन वाला सर्च पेज और वन-टैप ट्रेंडिंग सर्च कीवर्ड्स।",
+          },
+          {
+            title: "ऐप-स्टाइल प्रोडक्ट डिटेल पेज",
+            detail:
+              "स्वाइप फोटो गैलरी, विशलिस्ट, रेटिंग, डिस्काउंट बैज और नीचे फिक्स Add to Cart / Buy Now बार।",
+          },
+          {
+            title: "अकाउंट और सेटिंग्स हब",
+            detail:
+              "Orders, Wishlist, Alerts बैज, Address और प्रोफाइल सेटिंग्स वाला साफ अकाउंट स्क्रीन।",
+          },
+        ],
+        screenshots: {
+          showcase: {
+            label: "ओवरव्यू",
+            title: "मोबाइल ऐप स्क्रीन शोकेस",
+            caption:
+              "तीन मुख्य स्क्रीन्स एक साथ: ऑनबोर्डिंग, कैटेगरी डायरेक्टरी और प्रोडक्ट डिटेल पेज।",
+          },
+          onboarding: {
+            label: "ऑनबोर्डिंग",
+            title: "वेलकम और ऑनबोर्डिंग स्क्रीन",
+            caption:
+              "साफ टाइपोग्राफी, डार्क एडिटोरियल फोटो, Get Started और Skip बटन के साथ।",
+          },
+          categories: {
+            label: "कैटेगरी",
+            title: "कैटेगरी डायरेक्टरी",
+            caption:
+              "Sneakers, Apparel और Accessories के नंबर वाले कार्ड्स और ब्रांड चिप्स।",
+          },
+          product: {
+            label: "प्रोडक्ट",
+            title: "स्वाइप प्रोडक्ट डिटेल और स्टिकी बार",
+            caption:
+              "मल्टी-फोटो गैलरी, डिस्काउंट बैज और नीचे फिक्स Add to Cart / Buy Now बार।",
+          },
+          account: {
+            label: "अकाउंट",
+            title: "अकाउंट और प्रोफाइल हब",
+            caption:
+              "Sign In / Create Account, Orders, Wishlist, Alerts और प्रोफाइल सेटिंग्स।",
+          },
+        },
+      },
+      "southern-serenade": {
+        category: "वेडिंग और इवेंट इनविटेशन",
+        projectType: "मोबाइल-फर्स्ट डिजिटल कार्ड",
+        shortDescription:
+          "एक शाही साउथ इंडियन डिजिटल शादी व इवेंट इनविटेशन — वैक्स-सील लिफाफा ओपनिंग, मोर वीडियो हीरो, फूलों की टाइमलाइन, QR वेन्यू लोकेशन, स्वान-डोर RSVP और लाइव काउंटडाउन के साथ।",
+        description:
+          "Southern Serenade एक मोबाइल-फर्स्ट डिजिटल इनविटेशन है, जिसे बरगंडी, आइवरी और गोल्ड कलर में बनाया गया है। इसमें वैक्स-सील लिफाफा ओपनिंग, मोर वीडियो बैकग्राउंड, कपल पोलरॉइड स्टोरी, QR कोड वाला वेन्यू कार्ड, टाइमलाइन, लाइव काउंटडाउन और इंटरैक्टिव RSVP फॉर्म शामिल हैं।",
+        features: [
+          {
+            title: "वैक्स-सील लिफाफा ओपनिंग और म्यूज़िक",
+            detail:
+              "सोने की कढ़ाई वाला लिफाफा जिस पर Tap to Open दबाते ही कार्ड खुलता है और बैकग्राउंड म्यूज़िक कंट्रोल चालू हो जाता है।",
+          },
+          {
+            title: "पीकॉक वीडियो हीरो और गुलाब की पंखुड़ियाँ",
+            detail:
+              "लूपिंग मोर वीडियो बैकग्राउंड, उड़ती गुलाब की पंखुड़ियाँ, तारीख का मेडल और स्मूथ स्क्रॉल बटन।",
+          },
+          {
+            title: "कपल स्टोरी और शुभ आमंत्रण",
+            detail:
+              "पोलरॉइड फोटो कार्ड्स, फूलों वाला आर्च, सिल्क पर्दे और पारंपरिक कलश के साथ सुंदर इनविटेशन संदेश।",
+          },
+          {
+            title: "वेन्यू कार्ड, QR कोड और Google Maps",
+            detail:
+              "स्कैन करने लायक बरगंडी QR कोड और एक टैप में Google Maps रास्ता दिखाने वाला बटन।",
+          },
+          {
+            title: "फूलों वाली टाइमलाइन और काउंटडाउन",
+            detail:
+              "हल्दी, शादी और रिसेप्शन के समय के साथ सेकंड-दर-सेकंड चलने वाला लाइव काउंटडाउन।",
+          },
+          {
+            title: "स्वान-डोर इंटरैक्टिव RSVP",
+            detail:
+              "रीप्ले बटन वाले एनिमेटेड दरवाज़े, आने-न आने का टॉगल, मेहमान संख्या स्टेपर, इवेंट चेकबॉक्स और शुभकामना संदेश।",
+          },
+        ],
+        screenshots: {
+          showcase: {
+            label: "ओवरव्यू",
+            title: "डिजिटल इनविटेशन शोकेस",
+            caption:
+              "तीन खास स्क्रीन्स एक साथ: वैक्स-सील लिफाफा, पीकॉक वीडियो हीरो और QR कोड वेन्यू कार्ड।",
+          },
+          envelope: {
+            label: "लिफाफा",
+            title: "वैक्स-सील ओपनिंग गेट",
+            caption:
+              "कमल वैक्स-सील और मोती के लटकन वाला लिफाफा, Tap to Open बटन के साथ।",
+          },
+          venue: {
+            label: "वेन्यू",
+            title: "लोटस आर्च और QR लोकेशन कार्ड",
+            caption:
+              "मोर और कमल के साथ लाइव QR कोड और Google Maps डायरेक्शन बटन।",
+          },
+          schedule: {
+            label: "शेड्यूल",
+            title: "फूलों वाली इवेंट टाइमलाइन",
+            caption:
+              "हल्दी, शादी और रिसेप्शन के समय दिखाने वाली सुंदर टाइमलाइन।",
+          },
+          rsvp: {
+            label: "RSVP",
+            title: "इंटरैक्टिव RSVP फॉर्म",
+            caption:
+              "मेहमानों के आने की पुष्टि, संख्या स्टेपर और इवेंट सेलेक्शन चेकबॉक्स।",
+          },
+        },
+      },
       "forever-together": {
         category: "वेडिंग और इवेंट वेबसाइट",
         projectType: "पर्सनल पोर्टफोलियो प्रोजेक्ट",
@@ -1135,6 +1567,222 @@ export const translations: Record<Language, TranslationDict> = {
       },
     },
     projects: {
+      "driphunter-web": {
+        category: "ई-कॉमर्स वेबसाइट",
+        projectType: "रिस्पॉन्सिव्ह वेब स्टोरफ्रंट",
+        shortDescription:
+          "एक आधुनिक स्ट्रीटवेअर ई-कॉमर्स वेबसाइट — 3D हीरो बॅनर, डेली डील्स काउंटडाउन, कॅटलॉग फिल्टर्स, प्रॉडक्ट पेज, विशलिस्ट, बॅग आणि पूर्ण मोबाइल रिस्पॉन्सिव्ह डिझाइनसह.",
+        description:
+          "DripHunter ही एक प्रीमियम स्ट्रीटवेअर ई-कॉमर्स फ्रंटएंड वेबसाइट आहे. यात मल्टी-स्लाइड हीरो बॅनर, सर्च बार, कॅटेगरी मार्की, डेली डील्स काउंटडाउन, फिल्टर कॅटलॉग, प्रॉडक्ट डिटेल पेज आणि सहज मोबाइल शॉपिंग अनुभव आहे.",
+        features: [
+          {
+            title: "आधुनिक स्टोरफ्रंट आणि हीरो बॅनर",
+            detail:
+              "3-स्लाइड हीरो बॅनर, लोकेशन सिलेक्टर, विशलिस्ट, नोटिफिकेशन आणि लाइव्ह बॅग काउंटरसह.",
+          },
+          {
+            title: "स्मार्ट सर्च आणि कॅटेगरी नेव्हिगेशन",
+            detail:
+              "व्हॉइस/इमेज सर्च आयकॉन असलेला सर्च बार, ड्रॉपडाउन मेनू आणि फिरणारी कॅटेगरी पट्टी.",
+          },
+          {
+            title: "डेली डील्स आणि काउंटडाउन टाइमर",
+            detail:
+              "Deals of the Day लाइव्ह काउंटडाउन, ब्रँड स्पॉटलाइट आणि क्यूरेटेड शॉप-द-लुक सेक्शन.",
+          },
+          {
+            title: "फिल्टर कॅटलॉग आणि सॉर्टिंग",
+            detail:
+              "ब्रँड, किंमत, साइझ, कलर आणि स्टॉक फिल्टरसह /shop कॅटलॉग पेज.",
+          },
+          {
+            title: "सविस्तर प्रॉडक्ट पेज",
+            detail:
+              "मल्टी-इमेज गॅलरी, कलर ऑप्शन्स, साइझ पिकर, क्वांटिटी सिलेक्टर, Add to Bag आणि Express Checkout.",
+          },
+          {
+            title: "पूर्ण मोबाइल रिस्पॉन्सिव्ह डिझाइन",
+            detail:
+              "मोबाइलवर कॉम्पॅक्ट हेडर, सहज स्वाइप आणि खाली 4-टॅब नेव्हिगेशन बार.",
+          },
+        ],
+        screenshots: {
+          hero: {
+            label: "हीरो",
+            title: "Drip Vault Sale हीरो आणि हेडर",
+            caption:
+              "सर्च बार, विशलिस्ट, बॅग काउंटर आणि 3-स्लाइड हीरो बॅनरसह आकर्षक होमपेज.",
+          },
+          deals: {
+            label: "डील्स",
+            title: "न्यू अरायव्हल्स आणि डेली डील्स",
+            caption:
+              "साइझ व कलर ऑप्शनसह प्रॉडक्ट कार्ड्स आणि लाइव्ह काउंटडाउन डील्स सेक्शन.",
+          },
+          product: {
+            label: "प्रॉडक्ट",
+            title: "प्रॉडक्ट डिटेल आणि चेकआउट",
+            caption:
+              "मल्टी-थंबनेल गॅलरी, कलर स्विच, साइझ पिकर, Add to Bag आणि Express Checkout.",
+          },
+          mobile: {
+            label: "मोबाइल",
+            title: "मोबाइल रिस्पॉन्सिव्ह व्ह्यू",
+            caption:
+              "फोनवर हॅम्बर्गर मेनू, बॅग बॅज, सर्च बार आणि खाली नेव्हिगेशन बार.",
+          },
+          footer: {
+            label: "फूटर",
+            title: "न्यूजलेटर आणि अ‍ॅनिमेटेड ट्रक फूटर",
+            caption:
+              "4-कॉलम फूटर, न्यूजलेटर फॉर्म, पेमेंट आयकॉन्स आणि डिलिव्हरी ट्रक अ‍ॅनिमेशन.",
+          },
+        },
+      },
+      "driphunter-app": {
+        category: "ई-कॉमर्स मोबाइल अ‍ॅप",
+        projectType: "मोबाइल-फर्स्ट वेब अ‍ॅप",
+        shortDescription:
+          "एक मोबाइल-फर्स्ट स्ट्रीटवेअर शॉपिंग अ‍ॅप UI — ऑनबोर्डिंग, कॅटेगरी डायरेक्टरी, ट्रेंडिंग सर्च, स्वाइप प्रॉडक्ट पेज, कार्ट आणि अकाउंट हबसह.",
+        description:
+          "DripHunter App हे एक लक्झरी मोबाइल-फर्स्ट ई-कॉमर्स वेब अ‍ॅप आहे, जे फोनवर एका हाताने सहज वापरण्यासाठी बनवले आहे. यात ऑनबोर्डिंग, 5-टॅब बॉटम नेव्हिगेशन, कॅटेगरी कार्ड्स, ट्रेंडिंग सर्च आणि अकाउंट सेक्शन समाविष्ट आहेत.",
+        features: [
+          {
+            title: "स्प्लॅश आणि ऑनबोर्डिंग फ्लो",
+            detail:
+              "फुल-स्क्रीन व्हिज्युअल, 'Your Style. Your Drop.' स्वागत, Get Started आणि Skip ऑप्शन.",
+          },
+          {
+            title: "5-टॅब बॉटम अ‍ॅप नेव्हिगेशन",
+            detail:
+              "Home, Categories, Search, Cart आणि Account मध्ये झटपट जाण्यासाठी फिक्स बार.",
+          },
+          {
+            title: "ग्लासमॉर्फिक कॅटेगरी डायरेक्टरी",
+            detail:
+              "Sneakers, Apparel आणि Accessories चे आकर्षक कार्ड्स आणि ब्रँड फिल्टर चिप्स.",
+          },
+          {
+            title: "सर्च आणि ट्रेंडिंग डिस्कव्हरी",
+            detail:
+              "व्हॉइस/कॅमेरा आयकॉनसह सर्च पेज आणि वन-टॅप ट्रेंडिंग कीवर्ड्स.",
+          },
+          {
+            title: "अ‍ॅप-स्टाइल प्रॉडक्ट डिटेल पेज",
+            detail:
+              "स्वाइप फोटो गॅलरी, विशलिस्ट, रेटिंग, डिस्काउंट बॅज आणि खाली फिक्स Add to Cart / Buy Now बार.",
+          },
+          {
+            title: "अकाउंट आणि सेटिंग्स हब",
+            detail:
+              "Orders, Wishlist, Alerts बॅज, Address आणि प्रोफाइल सेटिंग्स असलेले स्वच्छ स्क्रीन.",
+          },
+        ],
+        screenshots: {
+          showcase: {
+            label: "ओव्हरव्ह्यू",
+            title: "मोबाइल अ‍ॅप स्क्रीन शोकेस",
+            caption:
+              "तीन मुख्य स्क्रीन्स एकत्र: ऑनबोर्डिंग, कॅटेगरी डायरेक्टरी आणि प्रॉडक्ट डिटेल पेज.",
+          },
+          onboarding: {
+            label: "ऑनबोर्डिंग",
+            title: "वेलकम आणि ऑनबोर्डिंग स्क्रीन",
+            caption:
+              "स्वच्छ अक्षररचना, डार्क एडिटोरियल फोटो, Get Started आणि Skip बटणासह.",
+          },
+          categories: {
+            label: "कॅटेगरी",
+            title: "कॅटेगरी डायरेक्टरी",
+            caption:
+              "Sneakers, Apparel आणि Accessories चे क्रमांकित कार्ड्स आणि ब्रँड चिप्स.",
+          },
+          product: {
+            label: "प्रॉडक्ट",
+            title: "स्वाइप प्रॉडक्ट डिटेल आणि स्टिकी बार",
+            caption:
+              "मल्टी-फोटो गॅलरी, डिस्काउंट बॅज आणि खाली फिक्स Add to Cart / Buy Now बार.",
+          },
+          account: {
+            label: "अकाउंट",
+            title: "अकाउंट आणि प्रोफाइल हब",
+            caption:
+              "Sign In / Create Account, Orders, Wishlist, Alerts आणि प्रोफाइल सेटिंग्स.",
+          },
+        },
+      },
+      "southern-serenade": {
+        category: "लग्न आणि इव्हेंट पत्रिका",
+        projectType: "मोबाइल-फर्स्ट डिजिटल पत्रिका",
+        shortDescription:
+          "एक राजेशाही साउथ इंडियन डिजिटल लग्न व इव्हेंट पत्रिका — वॅक्स-सील लिफाफा ओपनिंग, मोर व्हिडिओ हीरो, फुलांची टाइमलाइन, QR लोकेशन, RSVP आणि लाइव्ह काउंटडाउनसह.",
+        description:
+          "Southern Serenade ही बरगंडी, आयव्हरी आणि गोल्ड रंगसंगतीतील मोबाइल-फर्स्ट डिजिटल पत्रिका आहे. यात वॅक्स-सील लिफाफा, मोर व्हिडिओ हीरो, पोलरॉइड स्टोरी, QR कोडसह स्थळाची माहिती, वेळापत्रक, काउंटडाउन आणि RSVP फॉर्म आहे.",
+        features: [
+          {
+            title: "वॅक्स-सील लिफाफा ओपनिंग आणि म्युझिक",
+            detail:
+              "नक्षीकाम केलेला लिफाफा ज्यावर Tap to Open दाबताच पत्रिका उघडते आणि म्युझिक कंट्रोल सुरू होतो.",
+          },
+          {
+            title: "मोर व्हिडिओ हीरो आणि गुलाबाच्या पाकळ्या",
+            detail:
+              "मोर व्हिडिओ बॅकग्राउंड, तरंगणाऱ्या पाकळ्या, तारखेचे मेडल आणि स्मूथ स्क्रॉल बटण.",
+          },
+          {
+            title: "कपल स्टोरी आणि शुभ निमंत्रण",
+            detail:
+              "पोलरॉइड फोटो कार्ड्स, फुलांची कमान आणि पारंपरिक कलशासह सुंदर निमंत्रण संदेश.",
+          },
+          {
+            title: "स्थळ कार्ड, QR कोड आणि Google Maps",
+            detail:
+              "स्कॅन करण्यायोग्य QR कोड आणि एका क्लिकवर Google Maps रस्ता दाखवणारे बटण.",
+          },
+          {
+            title: "फुलांची टाइमलाइन आणि काउंटडाउन",
+            detail:
+              "हळद, लग्न आणि रिसेप्शनच्या वेळेसह सेकंदा-सेकंदाला चालणारा लाइव्ह काउंटडाउन.",
+          },
+          {
+            title: "स्वान-डोर इंटरअ‍ॅक्टिव्ह RSVP",
+            detail:
+              "अ‍ॅनिमेटेड दरवाजे, उपस्थिती टॉगल, पाहुण्यांची संख्या स्टेपर आणि कार्यक्रम निवड बॉक्स.",
+          },
+        ],
+        screenshots: {
+          showcase: {
+            label: "ओव्हरव्ह्यू",
+            title: "डिजिटल पत्रिका शोकेस",
+            caption:
+              "तीन खास स्क्रीन्स एकत्र: वॅक्स-सील लिफाफा, मोर व्हिडिओ हीरो आणि QR स्थळ कार्ड.",
+          },
+          envelope: {
+            label: "लिफाफा",
+            title: "वॅक्स-सील ओपनिंग गेट",
+            caption:
+              "कमळ वॅक्स-सील आणि मोती लटकन असलेला लिफाफा, Tap to Open बटणासह.",
+          },
+          venue: {
+            label: "ठिकाण",
+            title: "कमळ कमान आणि QR लोकेशन कार्ड",
+            caption:
+              "मोर आणि कमळासह लाइव्ह QR कोड आणि Google Maps डायरेक्शन बटण.",
+          },
+          schedule: {
+            label: "वेळापत्रक",
+            title: "फुलांची इव्हेंट टाइमलाइन",
+            caption:
+              "हळद, लग्न आणि रिसेप्शनची वेळ दाखवणारी आकर्षक टाइमलाइन.",
+          },
+          rsvp: {
+            label: "RSVP",
+            title: "इंटरअ‍ॅक्टिव्ह RSVP फॉर्म",
+            caption:
+              "पाहुण्यांच्या उपस्थितीची नोंद, संख्या स्टेपर आणि कार्यक्रम निवड.",
+          },
+        },
+      },
       "forever-together": {
         category: "लग्न आणि इव्हेंट वेबसाइट",
         projectType: "पर्सनल पोर्टफोलियो प्रोजेक्ट",
